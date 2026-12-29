@@ -1,40 +1,44 @@
-# Всероссийская Фашистская Империя (Hearts of Iron IV Mod v2.0.0)
+# Всероссийская Фашистская Империя / All-Russian Fascist Empire (HOI4 Mod v2.0.0)
 
-Альтернативно-исторический сюжетный мод для **Hearts of Iron IV (версия 1.15.\*)**, преображающий СССР во **Всероссийскую Фашистскую Империю** под руководством **Razar Romanikh**.
-
-## Что добавляет мод
-- **Новая идеология:** Имперский фашизм (`imperial_fascism`) с собственной иконкой, трейтами лидера, косметическим тегом `SOV_FASH_MONARCHY` и полным набором флагов.
-- **Сюжетная ветка фокусов («Тайный Орден Третьего Рима»):** устранение Сталина, распад союзных республик, провозглашение Империи, Гражданская война и возвращение утраченных земель.
-- **Новые решения (Decisions):** расширенные решения по арсеналу, тотальной войне и польскому вопросу.
-- **Исторические события и Аляска:** проработанные ивенты с историческими справками (сменовеховство, младороссы, договор 1867 года) и защитой от сейв-скама при покупке Аляски.
-- **Уникальный портрет лидера:** кастомный портрет для Razar Romanikh.
-
-## Быстрая установка
-Скачайте архив репозитория (или файлы из раздела **Releases**) и положите в одну папку три файла:
-- `sov_fash_monarchy_bundle.zip`
-- `install_sov_fash_monarchy.bat` (для Windows)
-- `install_sov_fash_monarchy.sh` (для Linux)
-
-### На Windows
-Запустите **`install_sov_fash_monarchy.bat`** — скрипт сам распакует мод в `Документы\Paradox Interactive\Hearts of Iron IV\mod` и автоматически включит его в `dlc_load.json`.
-
-### На Linux (Arch / Steam / Wine)
-Выполните в терминале в папке с файлами:
-```bash
-bash install_sov_fash_monarchy.sh
-```
-
-## Совместимость
-- Версия игры: **1.15.\***
-- Мод изменяет ванильные файлы СССР и идеологий (`soviet.txt`, `00_ideologies.txt`, `cosmetic.txt`, `colors.txt`), поэтому **несовместим** с другими глобальными модами (Kaiserreich, TNO, Road to 56 и др.).
+**Hearts of Iron IV (HOI4 1.15.\*) Alternative History Mod** — сюжетный мод, преобразующий СССР во **Всероссийскую Фашистскую Империю (All-Russian Fascist Empire)** под руководством **Razar Romanikh**.
 
 ---
 
-## English Overview (Alternative USSR / Fascist Russia Mod)
-**All-Russian Fascist Empire** is a narrative-driven alternative history mod for **Hearts of Iron IV (v1.15.\*)** that transforms the Soviet Union into a fascist monarchy led by **Razar Romanikh** without altering the vanilla map or other nations.
+## 🇷🇺 Описание мода (Русский)
 
-- **New Ideology:** Imperial Fascism (`imperial_fascism`) with custom icons, leader traits, flags, and the `SOV_FASH_MONARCHY` cosmetic tag.
-- **Custom Focus Tree (*Secret Order of the Third Rome*):** Overthrow Stalin, trigger the collapse of the Soviet republics, proclaim the Empire, win the Civil War, and reclaim lost territories (including an anti-savescum Alaska purchase event chain).
-- **Easy Cross-Platform Setup:** Includes automated `.bat` (Windows) and `.sh` (Linux/Wine) installers that unpack the mod and update `dlc_load.json` automatically.
+Альтернативно-исторический сценарий для **Hearts of Iron IV (версия 1.15.\*)**, добавляющий новую идеологию, сюжетную ветку национальных фокусов и исторические события для Советского Союза.
 
-**Ключевые слова / Tags:** мод на альтернативный СССР Hearts of Iron IV, фашистская Россия HOI4, монархия СССР, новая ветка фокусов СССР, альтернативная Россия HOI4 без изменения ванилы, alternative USSR mod HOI4, fascist Russia focus tree.
+### Основные особенности
+- **Новая идеология и символика:** Имперский фашизм (`imperial_fascism`) с собственной иконкой, уникальными трейтами лидера, косметическим тегом `SOV_FASH_MONARCHY` и полным комплектом флагов.
+- **Сюжетная ветка фокусов («Тайный Орден Третьего Рима»):** устранение Сталина, распад союзных республик, провозглашение Империи во главе с **Razar Romanikh**, Гражданская война и возвращение утраченных территорий.
+- **Новые решения (Decisions):** расширенные механики по арсеналу, тотальной войне и польскому вопросу.
+- **Исторические ивенты и Русская Америка:** проработанные события с историческими справками (сменовеховство, младороссы, договор 1867 года) и защитой от сейв-скама (шанс 50/50 привязан к стартовому сохранению).
+- **Уникальный портрет лидера:** кастомный портрет для Razar Romanikh.
+
+### Быстрая установка (Windows и Linux)
+Скачайте файлы из раздела **[Releases](../../releases)** (`sov_fash_monarchy_bundle.zip` и установщик для вашей ОС) в одну папку:
+- **Windows:** запустите `install_sov_fash_monarchy.bat`
+- **Linux (Arch / Steam / Wine):** выполните `bash install_sov_fash_monarchy.sh`
+
+---
+
+## 🇬🇧 Mod Description (English)
+
+**All-Russian Fascist Empire** is an alternative history total-overhaul submod for **Hearts of Iron IV (v1.15.\*)**. It introduces a brand-new national focus branch, custom ideology, historical flavor events, decisions, and unique artwork for the Soviet Union (SOV).
+
+### Key Features
+- **Custom Ideology & Cosmetic Tag:** Adds *Imperial Fascism* (`imperial_fascism`) with custom icons, leader traits, `SOV_FASH_MONARCHY` cosmetic tag, and full flag sets.
+- **Story Focus Tree ("Secret Order of the Third Rome"):** Orchestrate a military-monarchist coup, deal with the collapse of Soviet republics, proclaim the Empire under **Razar Romanikh**, win the Civil War, and reclaim lost imperial territories.
+- **Custom Decisions & Mechanics:** New decision categories covering military arsenals, total war mobilization, and the Polish question.
+- **Alaska Purchase & Anti-Save-Scum Events:** Rich historical flavor events (Smenovekhovtsy, Mladorossi, 1867 Alaska Treaty) with a 50/50 seed-locked outcome for buying back Russian America from the USA.
+- **Custom Leader Portrait:** Includes a unique portrait for Razar Romanikh.
+
+### Quick Installation
+Download the latest release archive and installer from the **[Releases](../../releases)** tab into the same folder:
+- **Windows:** Run `install_sov_fash_monarchy.bat` (automatically extracts the mod and enables it in `dlc_load.json`).
+- **Linux:** Run `bash install_sov_fash_monarchy.sh`.
+
+### Compatibility
+- **Game Version:** Hearts of Iron IV `1.15.*`
+- **Language:** Russian localization included (`localisation/russian`).
+- **Conflicts:** Modifies vanilla Soviet and ideology files (`soviet.txt`, `00_ideologies.txt`, `cosmetic.txt`, `colors.txt`), so it is **not compatible** with other major overhaul mods (Kaiserreich, TNO, Road to 56).
