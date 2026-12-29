@@ -27,3 +27,14 @@ bash install_sov_fash_monarchy.sh
 ## Совместимость
 - Версия игры: **1.15.\***
 - Мод изменяет ванильные файлы СССР и идеологий (`soviet.txt`, `00_ideologies.txt`, `cosmetic.txt`, `colors.txt`), поэтому **несовместим** с другими глобальными модами (Kaiserreich, TNO, Road to 56 и др.).
+
+---
+
+## English Overview (Alternative USSR / Fascist Russia Mod)
+**All-Russian Fascist Empire** is a narrative-driven alternative history mod for **Hearts of Iron IV (v1.15.\*)** that transforms the Soviet Union into a fascist monarchy led by **Razar Romanikh** without altering the vanilla map or other nations.
+
+- **New Ideology:** Imperial Fascism (`imperial_fascism`) with custom icons, leader traits, flags, and the `SOV_FASH_MONARCHY` cosmetic tag.
+- **Custom Focus Tree (*Secret Order of the Third Rome*):** Overthrow Stalin, trigger the collapse of the Soviet republics, proclaim the Empire, win the Civil War, and reclaim lost territories (including an anti-savescum Alaska purchase event chain).
+- **Easy Cross-Platform Setup:** Includes automated `.bat` (Windows) and `.sh` (Linux/Wine) installers that unpack the mod and update `dlc_load.json` automatically.
+
+**Ключевые слова / Tags:** мод на альтернативный СССР Hearts of Iron IV, фашистская Россия HOI4, монархия СССР, новая ветка фокусов СССР, альтернативная Россия HOI4 без изменения ванилы, alternative USSR mod HOI4, fascist Russia focus tree.
