@@ -1,0 +1,404 @@
+characters = {
+
+	GER_mf_char_pol = {
+		name = GER_mf_char_pol_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GER_mf_char_pol_tok
+			allowed = { original_tag = GER }
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = GER_mf_active }
+			traits = { mf_adv_ideologue }
+			cost = 100
+		}
+	}
+
+	GER_mf_char_econ = {
+		name = GER_mf_char_econ_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GER_mf_char_econ_tok
+			allowed = { original_tag = GER }
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = GER_mf_active }
+			traits = { mf_adv_industrialist }
+			cost = 100
+		}
+	}
+
+	GER_mf_char_gen = {
+		name = GER_mf_char_gen_name
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_1
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+		}
+	}
+
+	GER_mf_char_theo = {
+		name = GER_mf_char_theo_name
+		portraits = {
+			army = { small = GFX_idea_generic_army_europe_1 }
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GER_mf_char_theo_tok
+			allowed = { original_tag = GER }
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = GER_mf_active }
+			traits = { mf_adv_strategist }
+			cost = 100
+		}
+	}
+
+	ENG_mf_char_pol = {
+		name = ENG_mf_char_pol_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_mf_char_pol_tok
+			allowed = { original_tag = ENG }
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ENG_mf_active }
+			traits = { mf_adv_ideologue }
+			cost = 100
+		}
+	}
+
+	ENG_mf_char_econ = {
+		name = ENG_mf_char_econ_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_mf_char_econ_tok
+			allowed = { original_tag = ENG }
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ENG_mf_active }
+			traits = { mf_adv_industrialist }
+			cost = 100
+		}
+	}
+
+	ENG_mf_char_gen = {
+		name = ENG_mf_char_gen_name
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_1
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+		}
+	}
+
+	ENG_mf_char_theo = {
+		name = ENG_mf_char_theo_name
+		portraits = {
+			army = { small = GFX_idea_generic_army_europe_1 }
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ENG_mf_char_theo_tok
+			allowed = { original_tag = ENG }
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ENG_mf_active }
+			traits = { mf_adv_strategist }
+			cost = 100
+		}
+	}
+
+	FRA_mf_char_pol = {
+		name = FRA_mf_char_pol_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_mf_char_pol_tok
+			allowed = { original_tag = FRA }
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = FRA_mf_active }
+			traits = { mf_adv_ideologue }
+			cost = 100
+		}
+	}
+
+	FRA_mf_char_econ = {
+		name = FRA_mf_char_econ_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_mf_char_econ_tok
+			allowed = { original_tag = FRA }
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = FRA_mf_active }
+			traits = { mf_adv_industrialist }
+			cost = 100
+		}
+	}
+
+	FRA_mf_char_gen = {
+		name = FRA_mf_char_gen_name
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_1
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+		}
+	}
+
+	FRA_mf_char_theo = {
+		name = FRA_mf_char_theo_name
+		portraits = {
+			army = { small = GFX_idea_generic_army_europe_1 }
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = FRA_mf_char_theo_tok
+			allowed = { original_tag = FRA }
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = FRA_mf_active }
+			traits = { mf_adv_strategist }
+			cost = 100
+		}
+	}
+
+	USA_mf_char_pol = {
+		name = USA_mf_char_pol_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USA_mf_char_pol_tok
+			allowed = { original_tag = USA }
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = USA_mf_active }
+			traits = { mf_adv_ideologue }
+			cost = 100
+		}
+	}
+
+	USA_mf_char_econ = {
+		name = USA_mf_char_econ_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USA_mf_char_econ_tok
+			allowed = { original_tag = USA }
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = USA_mf_active }
+			traits = { mf_adv_industrialist }
+			cost = 100
+		}
+	}
+
+	USA_mf_char_gen = {
+		name = USA_mf_char_gen_name
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_1
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+		}
+	}
+
+	USA_mf_char_theo = {
+		name = USA_mf_char_theo_name
+		portraits = {
+			army = { small = GFX_idea_generic_army_europe_1 }
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = USA_mf_char_theo_tok
+			allowed = { original_tag = USA }
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = USA_mf_active }
+			traits = { mf_adv_strategist }
+			cost = 100
+		}
+	}
+
+	ITA_mf_char_pol = {
+		name = ITA_mf_char_pol_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ITA_mf_char_pol_tok
+			allowed = { original_tag = ITA }
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ITA_mf_active }
+			traits = { mf_adv_ideologue }
+			cost = 100
+		}
+	}
+
+	ITA_mf_char_econ = {
+		name = ITA_mf_char_econ_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ITA_mf_char_econ_tok
+			allowed = { original_tag = ITA }
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ITA_mf_active }
+			traits = { mf_adv_industrialist }
+			cost = 100
+		}
+	}
+
+	ITA_mf_char_gen = {
+		name = ITA_mf_char_gen_name
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_1
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+		}
+	}
+
+	ITA_mf_char_theo = {
+		name = ITA_mf_char_theo_name
+		portraits = {
+			army = { small = GFX_idea_generic_army_europe_1 }
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ITA_mf_char_theo_tok
+			allowed = { original_tag = ITA }
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ITA_mf_active }
+			traits = { mf_adv_strategist }
+			cost = 100
+		}
+	}
+
+	JAP_mf_char_pol = {
+		name = JAP_mf_char_pol_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_mf_char_pol_tok
+			allowed = { original_tag = JAP }
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = JAP_mf_active }
+			traits = { mf_adv_ideologue }
+			cost = 100
+		}
+	}
+
+	JAP_mf_char_econ = {
+		name = JAP_mf_char_econ_name
+		portraits = {
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = JAP_mf_char_econ_tok
+			allowed = { original_tag = JAP }
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = JAP_mf_active }
+			traits = { mf_adv_industrialist }
+			cost = 100
+		}
+	}
+
+	JAP_mf_char_gen = {
+		name = JAP_mf_char_gen_name
+		portraits = {
+			army = {
+				large = GFX_portrait_europe_generic_land_1
+				small = GFX_idea_generic_army_europe_2
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+		}
+	}
+
+	JAP_mf_char_theo = {
+		name = JAP_mf_char_theo_name
+		portraits = {
+			army = { small = GFX_idea_generic_army_europe_1 }
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = JAP_mf_char_theo_tok
+			allowed = { original_tag = JAP }
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = JAP_mf_active }
+			traits = { mf_adv_strategist }
+			cost = 100
+		}
+	}
+}

@@ -1,0 +1,45 @@
+MF_decrees_cat = {
+	icon = generic_propaganda
+	allowed = { OR = { tag = GER
+		tag = ENG
+		tag = FRA
+		tag = USA
+		tag = ITA
+		tag = JAP } }
+	visible = { OR = { AND = { tag = GER has_country_flag = GER_mf_active }
+		AND = { tag = ENG has_country_flag = ENG_mf_active }
+		AND = { tag = FRA has_country_flag = FRA_mf_active }
+		AND = { tag = USA has_country_flag = USA_mf_active }
+		AND = { tag = ITA has_country_flag = ITA_mf_active }
+		AND = { tag = JAP has_country_flag = JAP_mf_active } } }
+}
+MF_arsenal_cat = {
+	icon = generic_tank
+	allowed = { OR = { tag = GER
+		tag = ENG
+		tag = FRA
+		tag = USA
+		tag = ITA
+		tag = JAP } }
+	visible = { OR = { AND = { tag = GER has_country_flag = GER_mf_active }
+		AND = { tag = ENG has_country_flag = ENG_mf_active }
+		AND = { tag = FRA has_country_flag = FRA_mf_active }
+		AND = { tag = USA has_country_flag = USA_mf_active }
+		AND = { tag = ITA has_country_flag = ITA_mf_active }
+		AND = { tag = JAP has_country_flag = JAP_mf_active } } }
+}
+MF_crusades_cat = {
+	icon = generic_major_war
+	allowed = { OR = { tag = GER
+		tag = ENG
+		tag = FRA
+		tag = USA
+		tag = ITA
+		tag = JAP } }
+	visible = { OR = { AND = { tag = GER has_country_flag = GER_mf_active }
+		AND = { tag = ENG has_country_flag = ENG_mf_active }
+		AND = { tag = FRA has_country_flag = FRA_mf_active }
+		AND = { tag = USA has_country_flag = USA_mf_active }
+		AND = { tag = ITA has_country_flag = ITA_mf_active }
+		AND = { tag = JAP has_country_flag = JAP_mf_active } } }
+}

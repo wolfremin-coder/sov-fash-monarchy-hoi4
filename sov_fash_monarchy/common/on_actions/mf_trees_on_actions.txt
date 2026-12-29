@@ -1,0 +1,134 @@
+on_actions = {
+	on_government_change = {
+		effect = {
+			if = {
+				limit = { tag = GER OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = GER_MONFASH
+			}
+			if = {
+				limit = { tag = ENG OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ENG_MONFASH
+			}
+			if = {
+				limit = { tag = FRA OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = FRA_MONFASH
+			}
+			if = {
+				limit = { tag = USA OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = USA_MONFASH
+			}
+			if = {
+				limit = { tag = ITA OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ITA_MONFASH
+			}
+			if = {
+				limit = { tag = JAP OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = JAP_MONFASH
+			}
+		}
+	}
+	on_civil_war_end = {
+		effect = {
+			if = {
+				limit = { tag = GER OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = GER_MONFASH
+			}
+			if = {
+				limit = { tag = ENG OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ENG_MONFASH
+			}
+			if = {
+				limit = { tag = FRA OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = FRA_MONFASH
+			}
+			if = {
+				limit = { tag = USA OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = USA_MONFASH
+			}
+			if = {
+				limit = { tag = ITA OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ITA_MONFASH
+			}
+			if = {
+				limit = { tag = JAP OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = JAP_MONFASH
+			}
+		}
+	}
+	on_peace = {
+		effect = {
+			if = {
+				limit = { tag = GER OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = GER_MONFASH
+			}
+			if = {
+				limit = { tag = ENG OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ENG_MONFASH
+			}
+			if = {
+				limit = { tag = FRA OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = FRA_MONFASH
+			}
+			if = {
+				limit = { tag = USA OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = USA_MONFASH
+			}
+			if = {
+				limit = { tag = ITA OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ITA_MONFASH
+			}
+			if = {
+				limit = { tag = JAP OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = JAP_MONFASH
+			}
+		}
+	}
+	on_monthly_GER = {
+		effect = {
+			if = {
+				limit = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = GER_MONFASH
+			}
+		}
+	}
+	on_monthly_ENG = {
+		effect = {
+			if = {
+				limit = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ENG_MONFASH
+			}
+		}
+	}
+	on_monthly_FRA = {
+		effect = {
+			if = {
+				limit = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = FRA_MONFASH
+			}
+		}
+	}
+	on_monthly_USA = {
+		effect = {
+			if = {
+				limit = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = USA_MONFASH
+			}
+		}
+	}
+	on_monthly_ITA = {
+		effect = {
+			if = {
+				limit = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = ITA_MONFASH
+			}
+		}
+	}
+	on_monthly_JAP = {
+		effect = {
+			if = {
+				limit = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+				set_cosmetic_tag = JAP_MONFASH
+			}
+		}
+	}
+}

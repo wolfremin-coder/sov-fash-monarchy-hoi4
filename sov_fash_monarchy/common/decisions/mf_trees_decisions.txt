@@ -1,0 +1,184 @@
+MF_majors_switch_cat = {
+
+	GLOBAL_dec_assassinate_all_majors = {
+		icon = generic_assassination
+		visible = {
+			NOT = { has_global_flag = mf_global_wave_done }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			GLOBAL_trigger_mf_assassination_wave = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	GER_dec_switch_to_mf_tree = {
+		icon = generic_form_nation
+		visible = {
+			tag = GER
+			NOT = { has_country_flag = GER_mf_tree_loaded }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			GER_activate_monfash_tree = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	GER_dec_lock_mf_color = {
+		icon = generic_political_discourse
+		visible = {
+			tag = GER
+			has_country_flag = GER_mf_active
+		}
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			set_cosmetic_tag = GER_MONFASH
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	ENG_dec_switch_to_mf_tree = {
+		icon = generic_form_nation
+		visible = {
+			tag = ENG
+			NOT = { has_country_flag = ENG_mf_tree_loaded }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			ENG_activate_monfash_tree = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ENG_dec_lock_mf_color = {
+		icon = generic_political_discourse
+		visible = {
+			tag = ENG
+			has_country_flag = ENG_mf_active
+		}
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			set_cosmetic_tag = ENG_MONFASH
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	FRA_dec_switch_to_mf_tree = {
+		icon = generic_form_nation
+		visible = {
+			tag = FRA
+			NOT = { has_country_flag = FRA_mf_tree_loaded }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			FRA_activate_monfash_tree = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	FRA_dec_lock_mf_color = {
+		icon = generic_political_discourse
+		visible = {
+			tag = FRA
+			has_country_flag = FRA_mf_active
+		}
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			set_cosmetic_tag = FRA_MONFASH
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	USA_dec_switch_to_mf_tree = {
+		icon = generic_form_nation
+		visible = {
+			tag = USA
+			NOT = { has_country_flag = USA_mf_tree_loaded }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			USA_activate_monfash_tree = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	USA_dec_lock_mf_color = {
+		icon = generic_political_discourse
+		visible = {
+			tag = USA
+			has_country_flag = USA_mf_active
+		}
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			set_cosmetic_tag = USA_MONFASH
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	ITA_dec_switch_to_mf_tree = {
+		icon = generic_form_nation
+		visible = {
+			tag = ITA
+			NOT = { has_country_flag = ITA_mf_tree_loaded }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			ITA_activate_monfash_tree = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ITA_dec_lock_mf_color = {
+		icon = generic_political_discourse
+		visible = {
+			tag = ITA
+			has_country_flag = ITA_mf_active
+		}
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			set_cosmetic_tag = ITA_MONFASH
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	JAP_dec_switch_to_mf_tree = {
+		icon = generic_form_nation
+		visible = {
+			tag = JAP
+			NOT = { has_country_flag = JAP_mf_tree_loaded }
+		}
+		available = { always = yes }
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			JAP_activate_monfash_tree = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	JAP_dec_lock_mf_color = {
+		icon = generic_political_discourse
+		visible = {
+			tag = JAP
+			has_country_flag = JAP_mf_active
+		}
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			set_cosmetic_tag = JAP_MONFASH
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -1,0 +1,108 @@
+add_namespace = mf_coup
+
+country_event = {
+	id = mf_coup.0
+	title = mf_coup.0.t
+	desc = mf_coup.0.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.0.a
+		ai_chance = { factor = 0 }
+		GLOBAL_trigger_mf_assassination_wave = yes
+	}
+	option = {
+		name = mf_coup.0.b
+		ai_chance = { factor = 100 }
+	}
+}
+
+country_event = {
+	id = mf_coup.1
+	title = mf_coup.1.t
+	desc = mf_coup.1.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.1.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_coup.2
+	title = mf_coup.2.t
+	desc = mf_coup.2.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.2.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_coup.3
+	title = mf_coup.3.t
+	desc = mf_coup.3.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.3.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_coup.4
+	title = mf_coup.4.t
+	desc = mf_coup.4.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.4.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_coup.5
+	title = mf_coup.5.t
+	desc = mf_coup.5.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.5.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_coup.6
+	title = mf_coup.6.t
+	desc = mf_coup.6.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.6.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+news_event = {
+	id = mf_coup.100
+	title = mf_coup.100.t
+	desc = mf_coup.100.d
+	picture = GFX_news_event_generic_rally
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = mf_coup.100.a
+	}
+}

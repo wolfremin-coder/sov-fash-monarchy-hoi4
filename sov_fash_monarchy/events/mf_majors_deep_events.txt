@@ -1,0 +1,309 @@
+add_namespace = mf_deep
+
+country_event = {
+	id = mf_deep.1
+	title = mf_deep.1.t
+	desc = mf_deep.1.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.1.a
+		add_stability = 0.08
+		add_political_power = 75
+	}
+	option = {
+		name = mf_deep.1.b
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = mf_deep.11
+	title = mf_deep.11.t
+	desc = mf_deep.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.11.a
+		add_war_support = 0.10
+		add_manpower = 100000
+	}
+}
+
+country_event = {
+	id = mf_deep.30
+	title = mf_deep.30.t
+	desc = mf_deep.30.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.30.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_deep.2
+	title = mf_deep.2.t
+	desc = mf_deep.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.2.a
+		add_stability = 0.08
+		add_political_power = 75
+	}
+	option = {
+		name = mf_deep.2.b
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = mf_deep.12
+	title = mf_deep.12.t
+	desc = mf_deep.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.12.a
+		add_war_support = 0.10
+		add_manpower = 100000
+	}
+}
+
+country_event = {
+	id = mf_deep.31
+	title = mf_deep.31.t
+	desc = mf_deep.31.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.31.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_deep.3
+	title = mf_deep.3.t
+	desc = mf_deep.3.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.3.a
+		add_stability = 0.08
+		add_political_power = 75
+	}
+	option = {
+		name = mf_deep.3.b
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = mf_deep.13
+	title = mf_deep.13.t
+	desc = mf_deep.13.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.13.a
+		add_war_support = 0.10
+		add_manpower = 100000
+	}
+}
+
+country_event = {
+	id = mf_deep.32
+	title = mf_deep.32.t
+	desc = mf_deep.32.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.32.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_deep.4
+	title = mf_deep.4.t
+	desc = mf_deep.4.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.4.a
+		add_stability = 0.08
+		add_political_power = 75
+	}
+	option = {
+		name = mf_deep.4.b
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = mf_deep.14
+	title = mf_deep.14.t
+	desc = mf_deep.14.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.14.a
+		add_war_support = 0.10
+		add_manpower = 100000
+	}
+}
+
+country_event = {
+	id = mf_deep.33
+	title = mf_deep.33.t
+	desc = mf_deep.33.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.33.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_deep.5
+	title = mf_deep.5.t
+	desc = mf_deep.5.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.5.a
+		add_stability = 0.08
+		add_political_power = 75
+	}
+	option = {
+		name = mf_deep.5.b
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = mf_deep.15
+	title = mf_deep.15.t
+	desc = mf_deep.15.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.15.a
+		add_war_support = 0.10
+		add_manpower = 100000
+	}
+}
+
+country_event = {
+	id = mf_deep.34
+	title = mf_deep.34.t
+	desc = mf_deep.34.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.34.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_deep.6
+	title = mf_deep.6.t
+	desc = mf_deep.6.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.6.a
+		add_stability = 0.08
+		add_political_power = 75
+	}
+	option = {
+		name = mf_deep.6.b
+		add_war_support = 0.10
+		army_experience = 25
+	}
+}
+
+country_event = {
+	id = mf_deep.16
+	title = mf_deep.16.t
+	desc = mf_deep.16.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.16.a
+		add_war_support = 0.10
+		add_manpower = 100000
+	}
+}
+
+country_event = {
+	id = mf_deep.35
+	title = mf_deep.35.t
+	desc = mf_deep.35.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.35.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_deep.20
+	title = mf_deep.20.t
+	desc = mf_deep.20.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.20.a
+		ai_chance = { factor = 80 }
+		FROM = {
+			annex_country = { target = ROOT transfer_troops = yes }
+			country_event = { id = mf_deep.21 }
+		}
+	}
+	option = {
+		name = mf_deep.20.b
+		ai_chance = { factor = 20 }
+		FROM = {
+			create_wargoal = { type = annex_everything target = ROOT }
+			country_event = { id = mf_deep.22 }
+		}
+		add_named_threat = { threat = 4 name = mf_deep_ultimatum_refused }
+	}
+}
+
+country_event = {
+	id = mf_deep.21
+	title = mf_deep.21.t
+	desc = mf_deep.21.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.21.a
+		add_political_power = 75
+		add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = mf_deep.22
+	title = mf_deep.22.t
+	desc = mf_deep.22.d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+	option = {
+		name = mf_deep.22.a
+		add_war_support = 0.05
+	}
+}

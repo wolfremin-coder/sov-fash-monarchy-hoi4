@@ -1,0 +1,14 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = mf_coup_prompt_shown } }
+				set_global_flag = mf_coup_prompt_shown
+				random_country = {
+					limit = { is_ai = no }
+					country_event = { id = mf_coup.0 days = 2 }
+				}
+			}
+		}
+	}
+}

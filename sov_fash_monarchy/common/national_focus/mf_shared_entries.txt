@@ -1,0 +1,81 @@
+# Входные фокусы в отдельные монархо-фашистские древа для 6 мажоров
+
+shared_focus = {
+	id = GER_mf_entry
+	icon = GFX_goal_generic_demand_territory
+	x = 104
+	y = 0
+	cost = 4
+	ai_will_do = { factor = 0 }
+	available_if_capitulated = yes
+	allow_branch = {
+		tag = GER
+	}
+	completion_reward = {
+		GER_activate_monfash_tree = yes
+	}
+}
+
+shared_focus = {
+	id = ENG_mf_entry
+	icon = GFX_goal_generic_navy_battleship
+	x = 16
+	y = 0
+	cost = 4
+	ai_will_do = { factor = 0 }
+	available_if_capitulated = yes
+	allow_branch = {
+		tag = ENG
+	}
+	completion_reward = {
+		ENG_activate_monfash_tree = yes
+	}
+}
+
+shared_focus = {
+	id = USA_mf_entry
+	icon = GFX_goal_generic_construct_mil_factory
+	x = 77
+	y = 0
+	cost = 4
+	ai_will_do = { factor = 0 }
+	available_if_capitulated = yes
+	allow_branch = {
+		tag = USA
+	}
+	completion_reward = {
+		USA_activate_monfash_tree = yes
+	}
+}
+
+shared_focus = {
+	id = ITA_mf_entry
+	icon = GFX_goal_generic_roman_empire
+	x = 59
+	y = 0
+	cost = 4
+	ai_will_do = { factor = 0 }
+	available_if_capitulated = yes
+	allow_branch = {
+		tag = ITA
+	}
+	completion_reward = {
+		ITA_activate_monfash_tree = yes
+	}
+}
+
+shared_focus = {
+	id = JAP_mf_entry
+	icon = GFX_goal_generic_major_war
+	x = 42
+	y = 0
+	cost = 4
+	ai_will_do = { factor = 0 }
+	available_if_capitulated = yes
+	allow_branch = {
+		tag = JAP
+	}
+	completion_reward = {
+		JAP_activate_monfash_tree = yes
+	}
+}

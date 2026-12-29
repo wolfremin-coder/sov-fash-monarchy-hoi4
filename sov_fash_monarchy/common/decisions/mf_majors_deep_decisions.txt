@@ -1,0 +1,359 @@
+MF_decrees_cat = {
+	MF_dec_heavy_plants = {
+		icon = generic_construction
+		cost = 60
+		days_remove = 30
+		remove_effect = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_arms_plants = {
+		icon = generic_industry
+		cost = 60
+		days_remove = 30
+		remove_effect = {
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_prospect_resources = {
+		icon = generic_prospect_for_resources
+		cost = 50
+		fire_only_once = no
+		complete_effect = {
+			random_owned_controlled_state = {
+				add_resource = { type = steel amount = 12 }
+				add_resource = { type = tungsten amount = 8 }
+				add_resource = { type = oil amount = 6 }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_raise_guard = {
+		icon = generic_army_support
+		cost = 75
+		fire_only_once = yes
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_template = "Имперская Лейб-Гвардия" } }
+				division_template = {
+					name = "Имперская Лейб-Гвардия"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						artillery_brigade = { x = 2 y = 0 }
+						artillery_brigade = { x = 2 y = 1 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = { division = "name = \"1-я Гвардия MF\" division_template = \"Имперская Лейб-Гвардия\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"2-я Гвардия MF\" division_template = \"Имперская Лейб-Гвардия\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"3-я Гвардия MF\" division_template = \"Имперская Лейб-Гвардия\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"4-я Гвардия MF\" division_template = \"Имперская Лейб-Гвардия\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = ROOT }
+			}}
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+MF_arsenal_cat = {
+	MF_dec_tank_program = {
+		icon = generic_tank
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			army_experience = 35
+			add_tech_bonus = { name = mf_dec_arm bonus = 1.0 uses = 2 category = armor }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_stockpile_rifles = {
+		icon = generic_prepare_civil_war
+		cost = 40
+		complete_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 5000 }
+			add_manpower = 40000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_air_program = {
+		icon = generic_air
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			air_experience = 40
+			add_tech_bonus = { name = mf_dec_air bonus = 1.0 uses = 2 category = air_equipment }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_naval_program = {
+		icon = generic_naval
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			navy_experience = 40
+			random_owned_controlled_state = {
+				limit = { free_building_slots = { building = dockyard size > 0 include_locked = yes } }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MF_dec_rocket_nuclear = {
+		icon = generic_research
+		cost = 80
+		fire_only_once = yes
+		complete_effect = {
+			add_tech_bonus = { name = mf_dec_rock bonus = 1.0 uses = 1 category = rocketry }
+			add_tech_bonus = { name = mf_dec_nuc bonus = 1.0 uses = 1 category = nuclear }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+MF_crusades_cat = {
+	MF_dec_total_war_mob = {
+		icon = generic_prepare_civil_war
+		cost = 75
+		fire_only_once = yes
+		complete_effect = {
+			add_ideas = tot_economic_mobilisation
+			add_war_support = 0.15
+			add_manpower = 150000
+			add_named_threat = { threat = 5 name = mf_dec_threat_tw }
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	GER_dec_ultimatum_1 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = GER
+			has_country_flag = GER_mf_active
+			country_exists = AUS
+			NOT = { is_in_faction_with = AUS }
+			NOT = { AUS = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			AUS = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = GER_mf_threat_AUS }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	GER_dec_ultimatum_2 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = GER
+			has_country_flag = GER_mf_active
+			country_exists = CZE
+			NOT = { is_in_faction_with = CZE }
+			NOT = { CZE = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			CZE = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = GER_mf_threat_CZE }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ENG_dec_ultimatum_1 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = ENG
+			has_country_flag = ENG_mf_active
+			country_exists = IRE
+			NOT = { is_in_faction_with = IRE }
+			NOT = { IRE = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			IRE = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = ENG_mf_threat_IRE }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ENG_dec_ultimatum_2 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = ENG
+			has_country_flag = ENG_mf_active
+			country_exists = DEN
+			NOT = { is_in_faction_with = DEN }
+			NOT = { DEN = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			DEN = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = ENG_mf_threat_DEN }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	FRA_dec_ultimatum_1 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = FRA
+			has_country_flag = FRA_mf_active
+			country_exists = BEL
+			NOT = { is_in_faction_with = BEL }
+			NOT = { BEL = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			BEL = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = FRA_mf_threat_BEL }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	FRA_dec_ultimatum_2 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = FRA
+			has_country_flag = FRA_mf_active
+			country_exists = SWI
+			NOT = { is_in_faction_with = SWI }
+			NOT = { SWI = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			SWI = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = FRA_mf_threat_SWI }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	USA_dec_ultimatum_1 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = USA
+			has_country_flag = USA_mf_active
+			country_exists = MEX
+			NOT = { is_in_faction_with = MEX }
+			NOT = { MEX = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			MEX = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = USA_mf_threat_MEX }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	USA_dec_ultimatum_2 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = USA
+			has_country_flag = USA_mf_active
+			country_exists = CUB
+			NOT = { is_in_faction_with = CUB }
+			NOT = { CUB = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			CUB = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = USA_mf_threat_CUB }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ITA_dec_ultimatum_1 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = ITA
+			has_country_flag = ITA_mf_active
+			country_exists = ALB
+			NOT = { is_in_faction_with = ALB }
+			NOT = { ALB = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			ALB = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = ITA_mf_threat_ALB }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ITA_dec_ultimatum_2 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = ITA
+			has_country_flag = ITA_mf_active
+			country_exists = SWI
+			NOT = { is_in_faction_with = SWI }
+			NOT = { SWI = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			SWI = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = ITA_mf_threat_SWI }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	JAP_dec_ultimatum_1 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = JAP
+			has_country_flag = JAP_mf_active
+			country_exists = SIA
+			NOT = { is_in_faction_with = SIA }
+			NOT = { SIA = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			SIA = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = JAP_mf_threat_SIA }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	JAP_dec_ultimatum_2 = {
+		icon = generic_forceful_treaty
+		visible = {
+			tag = JAP
+			has_country_flag = JAP_mf_active
+			country_exists = SHX
+			NOT = { is_in_faction_with = SHX }
+			NOT = { SHX = { is_subject_of = ROOT } }
+		}
+		available = { has_war_support > 0.35 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			SHX = { country_event = { id = mf_deep.20 days = 1 } }
+			add_named_threat = { threat = 4 name = JAP_mf_threat_SHX }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

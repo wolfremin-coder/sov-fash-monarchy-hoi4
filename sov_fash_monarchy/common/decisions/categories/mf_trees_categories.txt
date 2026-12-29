@@ -1,0 +1,25 @@
+MF_majors_switch_cat = {
+	icon = generic_propaganda
+	allowed = {
+		OR = {
+			tag = GER
+			tag = ENG
+			tag = FRA
+			tag = USA
+			tag = ITA
+			tag = JAP
+			tag = SOV
+		}
+	}
+	visible = {
+		OR = {
+			tag = GER
+			tag = ENG
+			tag = FRA
+			tag = USA
+			tag = ITA
+			tag = JAP
+			tag = SOV
+		}
+	}
+}

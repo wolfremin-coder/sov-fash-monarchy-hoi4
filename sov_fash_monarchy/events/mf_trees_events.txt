@@ -1,0 +1,289 @@
+add_namespace = mf_tree
+
+country_event = {
+	id = mf_tree.1
+	title = mf_tree.1.t
+	desc = mf_tree.1.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.2
+	title = mf_tree.2.t
+	desc = mf_tree.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.2.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.3
+	title = mf_tree.3.t
+	desc = mf_tree.3.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.3.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.4
+	title = mf_tree.4.t
+	desc = mf_tree.4.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.4.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.5
+	title = mf_tree.5.t
+	desc = mf_tree.5.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.5.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.6
+	title = mf_tree.6.t
+	desc = mf_tree.6.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.6.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.7
+	title = mf_tree.7.t
+	desc = mf_tree.7.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.7.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.8
+	title = mf_tree.8.t
+	desc = mf_tree.8.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.8.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.9
+	title = mf_tree.9.t
+	desc = mf_tree.9.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.9.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.10
+	title = mf_tree.10.t
+	desc = mf_tree.10.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.10.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.11
+	title = mf_tree.11.t
+	desc = mf_tree.11.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.11.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.12
+	title = mf_tree.12.t
+	desc = mf_tree.12.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.12.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.13
+	title = mf_tree.13.t
+	desc = mf_tree.13.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.13.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.14
+	title = mf_tree.14.t
+	desc = mf_tree.14.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.14.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.15
+	title = mf_tree.15.t
+	desc = mf_tree.15.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.15.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.16
+	title = mf_tree.16.t
+	desc = mf_tree.16.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.16.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.17
+	title = mf_tree.17.t
+	desc = mf_tree.17.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.17.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.18
+	title = mf_tree.18.t
+	desc = mf_tree.18.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.18.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.19
+	title = mf_tree.19.t
+	desc = mf_tree.19.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.19.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.20
+	title = mf_tree.20.t
+	desc = mf_tree.20.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.20.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.21
+	title = mf_tree.21.t
+	desc = mf_tree.21.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.21.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.22
+	title = mf_tree.22.t
+	desc = mf_tree.22.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.22.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.23
+	title = mf_tree.23.t
+	desc = mf_tree.23.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.23.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_tree.24
+	title = mf_tree.24.t
+	desc = mf_tree.24.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_tree.24.a
+		add_political_power = 25
+	}
+}

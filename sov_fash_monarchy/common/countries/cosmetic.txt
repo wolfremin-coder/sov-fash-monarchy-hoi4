@@ -1954,32 +1954,28 @@ SOV_FASH_MONARCHY = {
 	color_ui = rgb { 142 68 173 }
 }
 
+# === МОНАРХО-ФАШИСТСКИЕ МАЖОРЫ: УНИКАЛЬНЫЕ ЦВЕТА ===
 GER_MONFASH = {
-	color = rgb { 84 44 112 }
-	color_ui = rgb { 118 66 152 }
+	color = rgb { 18 118 76 }
+	color_ui = rgb { 28 158 102 }
 }
-
 ENG_MONFASH = {
-	color = rgb { 108 52 131 }
-	color_ui = rgb { 146 78 174 }
+	color = rgb { 212 165 28 }
+	color_ui = rgb { 240 194 48 }
 }
-
 FRA_MONFASH = {
-	color = rgb { 98 38 118 }
-	color_ui = rgb { 136 62 162 }
+	color = rgb { 24 72 168 }
+	color_ui = rgb { 45 102 214 }
 }
-
 USA_MONFASH = {
-	color = rgb { 74 42 128 }
-	color_ui = rgb { 108 68 178 }
+	color = rgb { 166 28 48 }
+	color_ui = rgb { 209 44 68 }
 }
-
 ITA_MONFASH = {
-	color = rgb { 122 30 112 }
-	color_ui = rgb { 162 54 150 }
+	color = rgb { 196 108 26 }
+	color_ui = rgb { 230 135 42 }
 }
-
 JAP_MONFASH = {
-	color = rgb { 104 28 102 }
-	color_ui = rgb { 146 50 144 }
+	color = rgb { 22 138 148 }
+	color_ui = rgb { 36 178 190 }
 }

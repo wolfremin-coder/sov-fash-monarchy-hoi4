@@ -1,0 +1,170 @@
+ideas = {
+	industrial_concern = {
+		GER_mf_concern_ind = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = GER }
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = GER_mf_active }
+			research_bonus = { industry = 0.15 }
+			modifier = { production_speed_buildings_factor = 0.10 }
+			cost = 100
+		}
+		ENG_mf_concern_ind = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = ENG }
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ENG_mf_active }
+			research_bonus = { industry = 0.15 }
+			modifier = { production_speed_buildings_factor = 0.10 }
+			cost = 100
+		}
+		FRA_mf_concern_ind = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = FRA }
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = FRA_mf_active }
+			research_bonus = { industry = 0.15 }
+			modifier = { production_speed_buildings_factor = 0.10 }
+			cost = 100
+		}
+		USA_mf_concern_ind = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = USA }
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = USA_mf_active }
+			research_bonus = { industry = 0.15 }
+			modifier = { production_speed_buildings_factor = 0.10 }
+			cost = 100
+		}
+		ITA_mf_concern_ind = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = ITA }
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ITA_mf_active }
+			research_bonus = { industry = 0.15 }
+			modifier = { production_speed_buildings_factor = 0.10 }
+			cost = 100
+		}
+		JAP_mf_concern_ind = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = JAP }
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = JAP_mf_active }
+			research_bonus = { industry = 0.15 }
+			modifier = { production_speed_buildings_factor = 0.10 }
+			cost = 100
+		}
+	}
+	tank_manufacturer = {
+		GER_mf_concern_tank = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = GER }
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = GER_mf_active }
+			research_bonus = { armor = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_speed_factor = 0.05 }
+			cost = 100
+		}
+		ENG_mf_concern_tank = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = ENG }
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ENG_mf_active }
+			research_bonus = { armor = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_speed_factor = 0.05 }
+			cost = 100
+		}
+		FRA_mf_concern_tank = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = FRA }
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = FRA_mf_active }
+			research_bonus = { armor = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_speed_factor = 0.05 }
+			cost = 100
+		}
+		USA_mf_concern_tank = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = USA }
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = USA_mf_active }
+			research_bonus = { armor = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_speed_factor = 0.05 }
+			cost = 100
+		}
+		ITA_mf_concern_tank = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = ITA }
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ITA_mf_active }
+			research_bonus = { armor = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_speed_factor = 0.05 }
+			cost = 100
+		}
+		JAP_mf_concern_tank = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = JAP }
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = JAP_mf_active }
+			research_bonus = { armor = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_speed_factor = 0.05 }
+			cost = 100
+		}
+	}
+	naval_manufacturer = {
+		GER_mf_concern_naval = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = GER }
+			visible = { OR = { has_country_flag = GER_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = GER_mf_active }
+			research_bonus = { naval_equipment = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			cost = 100
+		}
+		ENG_mf_concern_naval = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = ENG }
+			visible = { OR = { has_country_flag = ENG_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ENG_mf_active }
+			research_bonus = { naval_equipment = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			cost = 100
+		}
+		FRA_mf_concern_naval = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = FRA }
+			visible = { OR = { has_country_flag = FRA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = FRA_mf_active }
+			research_bonus = { naval_equipment = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			cost = 100
+		}
+		USA_mf_concern_naval = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = USA }
+			visible = { OR = { has_country_flag = USA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = USA_mf_active }
+			research_bonus = { naval_equipment = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			cost = 100
+		}
+		ITA_mf_concern_naval = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = ITA }
+			visible = { OR = { has_country_flag = ITA_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = ITA_mf_active }
+			research_bonus = { naval_equipment = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			cost = 100
+		}
+		JAP_mf_concern_naval = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = JAP }
+			visible = { OR = { has_country_flag = JAP_mf_active has_government = imperial_fascism } }
+			available = { has_country_flag = JAP_mf_active }
+			research_bonus = { naval_equipment = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			cost = 100
+		}
+	}
+}

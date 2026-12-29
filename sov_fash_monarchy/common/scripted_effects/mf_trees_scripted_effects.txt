@@ -1,0 +1,318 @@
+# Активация монархо-фашизма: убийство прежнего президента/лидера + новый правитель + древо
+
+GER_activate_monfash_tree = {
+	if = {
+		limit = { NOT = { has_country_flag = GER_mf_assassinated } }
+		set_country_flag = GER_mf_assassinated
+		if = {
+			limit = { NOT = { has_government = imperial_fascism } }
+			kill_country_leader = yes
+		}
+	}
+	set_country_flag = GER_mf_active
+	set_cosmetic_tag = GER_MONFASH
+	set_politics = {
+		ruling_party = imperial_fascism
+		elections_allowed = no
+	}
+	set_popularities = {
+		imperial_fascism = 78
+		democratic = 6
+		communism = 6
+		fascism = 5
+		neutrality = 5
+	}
+	create_country_leader = {
+		name = GER_MF_LEADER_NAME
+		desc = GER_MF_LEADER_DESC
+		picture = "gfx/leaders/GER/Portrait_Germany_Wilhelm_List.dds"
+		expire = "1965.1.1"
+		ideology = third_rome_absolutism
+		traits = { mf_crown_autocrat }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = GER_mf_tree_loaded } }
+		set_country_flag = GER_mf_tree_loaded
+		load_focus_tree = {
+			tree = ger_monfash_tree
+			keep_completed = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = GER_mf_coup_event_fired } }
+		set_country_flag = GER_mf_coup_event_fired
+		country_event = { id = mf_coup.1 }
+	}
+}
+
+ENG_activate_monfash_tree = {
+	if = {
+		limit = { NOT = { has_country_flag = ENG_mf_assassinated } }
+		set_country_flag = ENG_mf_assassinated
+		if = {
+			limit = { NOT = { has_government = imperial_fascism } }
+			kill_country_leader = yes
+		}
+	}
+	set_country_flag = ENG_mf_active
+	set_cosmetic_tag = ENG_MONFASH
+	set_politics = {
+		ruling_party = imperial_fascism
+		elections_allowed = no
+	}
+	set_popularities = {
+		imperial_fascism = 78
+		democratic = 6
+		communism = 6
+		fascism = 5
+		neutrality = 5
+	}
+	create_country_leader = {
+		name = ENG_MF_LEADER_NAME
+		desc = ENG_MF_LEADER_DESC
+		picture = "gfx/leaders/ENG/Portrait_Britain_Edward_Halifax.dds"
+		expire = "1965.1.1"
+		ideology = third_rome_absolutism
+		traits = { mf_crown_autocrat }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = ENG_mf_tree_loaded } }
+		set_country_flag = ENG_mf_tree_loaded
+		load_focus_tree = {
+			tree = eng_monfash_tree
+			keep_completed = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = ENG_mf_coup_event_fired } }
+		set_country_flag = ENG_mf_coup_event_fired
+		country_event = { id = mf_coup.2 }
+	}
+}
+
+FRA_activate_monfash_tree = {
+	if = {
+		limit = { NOT = { has_country_flag = FRA_mf_assassinated } }
+		set_country_flag = FRA_mf_assassinated
+		if = {
+			limit = { NOT = { has_government = imperial_fascism } }
+			kill_country_leader = yes
+		}
+	}
+	set_country_flag = FRA_mf_active
+	set_cosmetic_tag = FRA_MONFASH
+	set_politics = {
+		ruling_party = imperial_fascism
+		elections_allowed = no
+	}
+	set_popularities = {
+		imperial_fascism = 78
+		democratic = 6
+		communism = 6
+		fascism = 5
+		neutrality = 5
+	}
+	create_country_leader = {
+		name = FRA_MF_LEADER_NAME
+		desc = FRA_MF_LEADER_DESC
+		picture = "gfx/leaders/FRA/Portrait_France_Philippe_Petain.dds"
+		expire = "1965.1.1"
+		ideology = third_rome_absolutism
+		traits = { mf_crown_autocrat }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = FRA_mf_tree_loaded } }
+		set_country_flag = FRA_mf_tree_loaded
+		load_focus_tree = {
+			tree = fra_monfash_tree
+			keep_completed = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = FRA_mf_coup_event_fired } }
+		set_country_flag = FRA_mf_coup_event_fired
+		country_event = { id = mf_coup.3 }
+	}
+}
+
+USA_activate_monfash_tree = {
+	if = {
+		limit = { NOT = { has_country_flag = USA_mf_assassinated } }
+		set_country_flag = USA_mf_assassinated
+		if = {
+			limit = { NOT = { has_government = imperial_fascism } }
+			kill_country_leader = yes
+		}
+	}
+	set_country_flag = USA_mf_active
+	set_cosmetic_tag = USA_MONFASH
+	set_politics = {
+		ruling_party = imperial_fascism
+		elections_allowed = no
+	}
+	set_popularities = {
+		imperial_fascism = 78
+		democratic = 6
+		communism = 6
+		fascism = 5
+		neutrality = 5
+	}
+	create_country_leader = {
+		name = USA_MF_LEADER_NAME
+		desc = USA_MF_LEADER_DESC
+		picture = "gfx/leaders/USA/Portrait_USA_William_Dudley_Pelley.dds"
+		expire = "1965.1.1"
+		ideology = mladoross_corporatism
+		traits = { mf_iron_regent }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = USA_mf_tree_loaded } }
+		set_country_flag = USA_mf_tree_loaded
+		load_focus_tree = {
+			tree = usa_monfash_tree
+			keep_completed = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = USA_mf_coup_event_fired } }
+		set_country_flag = USA_mf_coup_event_fired
+		country_event = { id = mf_coup.4 }
+	}
+}
+
+ITA_activate_monfash_tree = {
+	if = {
+		limit = { NOT = { has_country_flag = ITA_mf_assassinated } }
+		set_country_flag = ITA_mf_assassinated
+		if = {
+			limit = { NOT = { has_government = imperial_fascism } }
+			kill_country_leader = yes
+		}
+	}
+	set_country_flag = ITA_mf_active
+	set_cosmetic_tag = ITA_MONFASH
+	set_politics = {
+		ruling_party = imperial_fascism
+		elections_allowed = no
+	}
+	set_popularities = {
+		imperial_fascism = 78
+		democratic = 6
+		communism = 6
+		fascism = 5
+		neutrality = 5
+	}
+	create_country_leader = {
+		name = ITA_MF_LEADER_NAME
+		desc = ITA_MF_LEADER_DESC
+		picture = "gfx/leaders/ITA/portrait_ITA_prince_umberto.dds"
+		expire = "1965.1.1"
+		ideology = third_rome_absolutism
+		traits = { mf_crown_autocrat }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = ITA_mf_tree_loaded } }
+		set_country_flag = ITA_mf_tree_loaded
+		load_focus_tree = {
+			tree = ita_monfash_tree
+			keep_completed = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = ITA_mf_coup_event_fired } }
+		set_country_flag = ITA_mf_coup_event_fired
+		country_event = { id = mf_coup.5 }
+	}
+}
+
+JAP_activate_monfash_tree = {
+	if = {
+		limit = { NOT = { has_country_flag = JAP_mf_assassinated } }
+		set_country_flag = JAP_mf_assassinated
+		if = {
+			limit = { NOT = { has_government = imperial_fascism } }
+			kill_country_leader = yes
+		}
+	}
+	set_country_flag = JAP_mf_active
+	set_cosmetic_tag = JAP_MONFASH
+	set_politics = {
+		ruling_party = imperial_fascism
+		elections_allowed = no
+	}
+	set_popularities = {
+		imperial_fascism = 78
+		democratic = 6
+		communism = 6
+		fascism = 5
+		neutrality = 5
+	}
+	create_country_leader = {
+		name = JAP_MF_LEADER_NAME
+		desc = JAP_MF_LEADER_DESC
+		picture = "gfx/leaders/JAP/portrait_JAP_hideki_tojo.dds"
+		expire = "1965.1.1"
+		ideology = mladoross_corporatism
+		traits = { mf_iron_regent }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = JAP_mf_tree_loaded } }
+		set_country_flag = JAP_mf_tree_loaded
+		load_focus_tree = {
+			tree = jap_monfash_tree
+			keep_completed = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = JAP_mf_coup_event_fired } }
+		set_country_flag = JAP_mf_coup_event_fired
+		country_event = { id = mf_coup.6 }
+	}
+}
+
+GLOBAL_trigger_mf_assassination_wave = {
+	if = {
+		limit = { country_exists = GER NOT = { has_country_flag = GER_mf_active } }
+		GER = {
+			GER_activate_monfash_tree = yes
+		}
+	}
+	if = {
+		limit = { country_exists = ENG NOT = { has_country_flag = ENG_mf_active } }
+		ENG = {
+			ENG_activate_monfash_tree = yes
+		}
+	}
+	if = {
+		limit = { country_exists = FRA NOT = { has_country_flag = FRA_mf_active } }
+		FRA = {
+			FRA_activate_monfash_tree = yes
+		}
+	}
+	if = {
+		limit = { country_exists = USA NOT = { has_country_flag = USA_mf_active } }
+		USA = {
+			USA_activate_monfash_tree = yes
+		}
+	}
+	if = {
+		limit = { country_exists = ITA NOT = { has_country_flag = ITA_mf_active } }
+		ITA = {
+			ITA_activate_monfash_tree = yes
+		}
+	}
+	if = {
+		limit = { country_exists = JAP NOT = { has_country_flag = JAP_mf_active } }
+		JAP = {
+			JAP_activate_monfash_tree = yes
+		}
+	}
+	set_global_flag = mf_global_wave_done
+	news_event = { id = mf_coup.100 days = 1 }
+}

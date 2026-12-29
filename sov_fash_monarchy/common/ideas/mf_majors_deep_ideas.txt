@@ -1,0 +1,130 @@
+ideas = {
+	country = {
+
+		GER_mf_idea_research = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = { research_speed_factor = 0.10 }
+		}
+		GER_mf_idea_gold = {
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = { consumer_goods_factor = -0.06 industrial_capacity_factory = 0.08 }
+		}
+		GER_mf_idea_doctrine = {
+			picture = generic_army_bonus
+			removal_cost = -1
+			modifier = { army_speed_factor = 0.10 army_org_factor = 0.08 army_attack_factor = 0.08 }
+		}
+		GER_mf_idea_crusade = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = { war_support_factor = 0.20 conscription = 0.02 justify_war_goal_time = -0.40 }
+		}
+
+		ENG_mf_idea_research = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = { research_speed_factor = 0.10 }
+		}
+		ENG_mf_idea_gold = {
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = { consumer_goods_factor = -0.06 industrial_capacity_factory = 0.08 }
+		}
+		ENG_mf_idea_doctrine = {
+			picture = generic_army_bonus
+			removal_cost = -1
+			modifier = { army_speed_factor = 0.10 army_org_factor = 0.08 army_attack_factor = 0.08 }
+		}
+		ENG_mf_idea_crusade = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = { war_support_factor = 0.20 conscription = 0.02 justify_war_goal_time = -0.40 }
+		}
+
+		FRA_mf_idea_research = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = { research_speed_factor = 0.10 }
+		}
+		FRA_mf_idea_gold = {
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = { consumer_goods_factor = -0.06 industrial_capacity_factory = 0.08 }
+		}
+		FRA_mf_idea_doctrine = {
+			picture = generic_army_bonus
+			removal_cost = -1
+			modifier = { army_speed_factor = 0.10 army_org_factor = 0.08 army_attack_factor = 0.08 }
+		}
+		FRA_mf_idea_crusade = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = { war_support_factor = 0.20 conscription = 0.02 justify_war_goal_time = -0.40 }
+		}
+
+		USA_mf_idea_research = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = { research_speed_factor = 0.10 }
+		}
+		USA_mf_idea_gold = {
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = { consumer_goods_factor = -0.06 industrial_capacity_factory = 0.08 }
+		}
+		USA_mf_idea_doctrine = {
+			picture = generic_army_bonus
+			removal_cost = -1
+			modifier = { army_speed_factor = 0.10 army_org_factor = 0.08 army_attack_factor = 0.08 }
+		}
+		USA_mf_idea_crusade = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = { war_support_factor = 0.20 conscription = 0.02 justify_war_goal_time = -0.40 }
+		}
+
+		ITA_mf_idea_research = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = { research_speed_factor = 0.10 }
+		}
+		ITA_mf_idea_gold = {
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = { consumer_goods_factor = -0.06 industrial_capacity_factory = 0.08 }
+		}
+		ITA_mf_idea_doctrine = {
+			picture = generic_army_bonus
+			removal_cost = -1
+			modifier = { army_speed_factor = 0.10 army_org_factor = 0.08 army_attack_factor = 0.08 }
+		}
+		ITA_mf_idea_crusade = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = { war_support_factor = 0.20 conscription = 0.02 justify_war_goal_time = -0.40 }
+		}
+
+		JAP_mf_idea_research = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = { research_speed_factor = 0.10 }
+		}
+		JAP_mf_idea_gold = {
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = { consumer_goods_factor = -0.06 industrial_capacity_factory = 0.08 }
+		}
+		JAP_mf_idea_doctrine = {
+			picture = generic_army_bonus
+			removal_cost = -1
+			modifier = { army_speed_factor = 0.10 army_org_factor = 0.08 army_attack_factor = 0.08 }
+		}
+		JAP_mf_idea_crusade = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = { war_support_factor = 0.20 conscription = 0.02 justify_war_goal_time = -0.40 }
+		}
+	}
+}
