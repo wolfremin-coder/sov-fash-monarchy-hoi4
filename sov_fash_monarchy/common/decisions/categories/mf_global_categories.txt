@@ -1,0 +1,30 @@
+GLOBAL_mf_path_cat = {
+	icon = generic_monarchism
+	allowed = {
+		OR = {
+			original_tag = GER
+			original_tag = ENG
+			original_tag = FRA
+			original_tag = USA
+			original_tag = ITA
+			original_tag = JAP
+		}
+	}
+	priority = 110
+}
+
+GLOBAL_mf_codex_cat = {
+	icon = generic_political_discourse
+	allowed = {
+		OR = {
+			original_tag = SOV
+			original_tag = GER
+			original_tag = ENG
+			original_tag = FRA
+			original_tag = USA
+			original_tag = ITA
+			original_tag = JAP
+		}
+	}
+	priority = 105
+}

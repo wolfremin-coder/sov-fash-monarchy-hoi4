@@ -1,0 +1,239 @@
+GLOBAL_mf_path_cat = {
+	GER_dec_start_monfash = {
+		icon = generic_form_nation
+		allowed = { original_tag = GER }
+		visible = { NOT = { has_focus_tree = ger_monfash_tree } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			load_focus_tree = { tree = ger_monfash_tree keep_completed = no }
+			country_event = { id = mf_ger.1 }
+		}
+	}
+	GER_dec_instant_monfash_color = {
+		icon = generic_national_unity
+		allowed = { original_tag = GER }
+		visible = { NOT = { has_cosmetic_tag = GER_MONFASH } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = GER_MONFASH
+			set_country_flag = MF_color_locked
+		}
+	}
+	ENG_dec_start_monfash = {
+		icon = generic_form_nation
+		allowed = { original_tag = ENG }
+		visible = { NOT = { has_focus_tree = eng_monfash_tree } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			load_focus_tree = { tree = eng_monfash_tree keep_completed = no }
+			country_event = { id = mf_eng.1 }
+		}
+	}
+	ENG_dec_instant_monfash_color = {
+		icon = generic_national_unity
+		allowed = { original_tag = ENG }
+		visible = { NOT = { has_cosmetic_tag = ENG_MONFASH } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = ENG_MONFASH
+			set_country_flag = MF_color_locked
+		}
+	}
+	FRA_dec_start_monfash = {
+		icon = generic_form_nation
+		allowed = { original_tag = FRA }
+		visible = { NOT = { has_focus_tree = fra_monfash_tree } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			load_focus_tree = { tree = fra_monfash_tree keep_completed = no }
+			country_event = { id = mf_fra.1 }
+		}
+	}
+	FRA_dec_instant_monfash_color = {
+		icon = generic_national_unity
+		allowed = { original_tag = FRA }
+		visible = { NOT = { has_cosmetic_tag = FRA_MONFASH } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = FRA_MONFASH
+			set_country_flag = MF_color_locked
+		}
+	}
+	USA_dec_start_monfash = {
+		icon = generic_form_nation
+		allowed = { original_tag = USA }
+		visible = { NOT = { has_focus_tree = usa_monfash_tree } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			load_focus_tree = { tree = usa_monfash_tree keep_completed = no }
+			country_event = { id = mf_usa.1 }
+		}
+	}
+	USA_dec_instant_monfash_color = {
+		icon = generic_national_unity
+		allowed = { original_tag = USA }
+		visible = { NOT = { has_cosmetic_tag = USA_MONFASH } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = USA_MONFASH
+			set_country_flag = MF_color_locked
+		}
+	}
+	ITA_dec_start_monfash = {
+		icon = generic_form_nation
+		allowed = { original_tag = ITA }
+		visible = { NOT = { has_focus_tree = ita_monfash_tree } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			load_focus_tree = { tree = ita_monfash_tree keep_completed = no }
+			country_event = { id = mf_ita.1 }
+		}
+	}
+	ITA_dec_instant_monfash_color = {
+		icon = generic_national_unity
+		allowed = { original_tag = ITA }
+		visible = { NOT = { has_cosmetic_tag = ITA_MONFASH } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = ITA_MONFASH
+			set_country_flag = MF_color_locked
+		}
+	}
+	JAP_dec_start_monfash = {
+		icon = generic_form_nation
+		allowed = { original_tag = JAP }
+		visible = { NOT = { has_focus_tree = jap_monfash_tree } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			load_focus_tree = { tree = jap_monfash_tree keep_completed = no }
+			country_event = { id = mf_jap.1 }
+		}
+	}
+	JAP_dec_instant_monfash_color = {
+		icon = generic_national_unity
+		allowed = { original_tag = JAP }
+		visible = { NOT = { has_cosmetic_tag = JAP_MONFASH } }
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = JAP_MONFASH
+			set_country_flag = MF_color_locked
+		}
+	}
+	GLOBAL_mf_summit_decision = {
+		icon = generic_national_unity
+		visible = { has_government = imperial_fascism }
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = { country_event = { id = mf_global.1 } }
+	}
+	GLOBAL_mf_arsenal_decision = {
+		icon = generic_industry
+		visible = { has_government = imperial_fascism }
+		cost = 60
+		days_re_enable = 180
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 10000 producer = ROOT }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 1000 producer = ROOT }
+			add_equipment_to_stockpile = { type = motorized_equipment amount = 800 producer = ROOT }
+			add_equipment_to_stockpile = { type = support_equipment amount = 500 producer = ROOT }
+		}
+	}
+	GLOBAL_mf_total_war_decision = {
+		icon = generic_army_support
+		visible = {
+			has_government = imperial_fascism
+			NOT = { has_idea = GLOBAL_idea_monfash_total_war }
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_ideas = tot_economic_mobilisation
+			add_ideas = GLOBAL_idea_monfash_total_war
+			add_named_threat = { threat = 15 name = MF_THREAT_GLOBAL }
+		}
+	}
+}
+
+GLOBAL_mf_codex_cat = {
+	MF_codex_open_index = {
+		icon = generic_political_discourse
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.0 } }
+	}
+	MF_codex_read_sov = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.1 } }
+	}
+	MF_codex_read_ger = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.2 } }
+	}
+	MF_codex_read_eng = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.3 } }
+	}
+	MF_codex_read_fra = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.4 } }
+	}
+	MF_codex_read_usa = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.5 } }
+	}
+	MF_codex_read_ita = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.6 } }
+	}
+	MF_codex_read_jap = {
+		icon = generic_form_nation
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.7 } }
+	}
+	MF_codex_read_chronicle = {
+		icon = generic_research
+		cost = 0
+		ai_will_do = { factor = 0 }
+		complete_effect = { country_event = { id = mf_codex.10 } }
+	}
+}

@@ -1,0 +1,75 @@
+ideas = {
+	country = {
+		GLOBAL_idea_monfash_crown = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_fascism_drift_bonus
+			modifier = {
+				imperial_fascism_drift = 0.45
+				communism_drift = -0.80
+				democratic_drift = -0.80
+				political_power_gain = 0.25
+				stability_factor = 0.10
+			}
+		}
+		GLOBAL_idea_monfash_syndicates = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				consumer_goods_factor = -0.10
+			}
+		}
+		GLOBAL_idea_monfash_guard = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.03
+				army_attack_factor = 0.10
+				army_org_factor = 0.08
+				planning_speed = 0.15
+			}
+		}
+		GLOBAL_idea_monfash_total_war = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				conscription = 0.04
+				industrial_capacity_factory = 0.18
+				army_attack_against_major_factor = 0.10
+				surrender_limit = 0.15
+			}
+		}
+		GLOBAL_idea_monfash_fleet = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				naval_damage_factor = 0.10
+				production_speed_dockyard_factor = 0.20
+				air_superiority_efficiency = 0.08
+			}
+		}
+		GLOBAL_idea_monfash_imperium = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_victors_of_ww1
+			modifier = {
+				political_power_factor = 0.15
+				war_support_factor = 0.15
+				research_speed_factor = 0.08
+				justify_war_goal_time = -0.35
+			}
+		}
+	}
+}

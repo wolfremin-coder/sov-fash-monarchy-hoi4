@@ -1,0 +1,424 @@
+add_namespace = mf_global
+
+add_namespace = mf_codex
+
+add_namespace = mf_ger
+
+add_namespace = mf_eng
+
+add_namespace = mf_fra
+
+add_namespace = mf_usa
+
+add_namespace = mf_ita
+
+add_namespace = mf_jap
+
+
+
+country_event = {
+	id = mf_ger.1
+	title = mf_ger.1.t
+	desc = mf_ger.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_ger.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_ger.2
+	title = mf_ger.2.t
+	desc = mf_ger.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_ger.2.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_ger.3
+	title = mf_ger.3.t
+	desc = mf_ger.3.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = {
+		name = mf_ger.3.a
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = mf_ger.4
+	title = mf_ger.4.t
+	desc = mf_ger.4.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mf_ger.4.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = mf_eng.1
+	title = mf_eng.1.t
+	desc = mf_eng.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_eng.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_eng.2
+	title = mf_eng.2.t
+	desc = mf_eng.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_eng.2.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_eng.3
+	title = mf_eng.3.t
+	desc = mf_eng.3.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = {
+		name = mf_eng.3.a
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = mf_eng.4
+	title = mf_eng.4.t
+	desc = mf_eng.4.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mf_eng.4.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = mf_fra.1
+	title = mf_fra.1.t
+	desc = mf_fra.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_fra.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_fra.2
+	title = mf_fra.2.t
+	desc = mf_fra.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_fra.2.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_fra.3
+	title = mf_fra.3.t
+	desc = mf_fra.3.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = {
+		name = mf_fra.3.a
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = mf_fra.4
+	title = mf_fra.4.t
+	desc = mf_fra.4.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mf_fra.4.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = mf_usa.1
+	title = mf_usa.1.t
+	desc = mf_usa.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_usa.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_usa.2
+	title = mf_usa.2.t
+	desc = mf_usa.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_usa.2.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_usa.3
+	title = mf_usa.3.t
+	desc = mf_usa.3.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = {
+		name = mf_usa.3.a
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = mf_usa.4
+	title = mf_usa.4.t
+	desc = mf_usa.4.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mf_usa.4.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = mf_ita.1
+	title = mf_ita.1.t
+	desc = mf_ita.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_ita.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_ita.2
+	title = mf_ita.2.t
+	desc = mf_ita.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_ita.2.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_ita.3
+	title = mf_ita.3.t
+	desc = mf_ita.3.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = {
+		name = mf_ita.3.a
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = mf_ita.4
+	title = mf_ita.4.t
+	desc = mf_ita.4.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mf_ita.4.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = mf_jap.1
+	title = mf_jap.1.t
+	desc = mf_jap.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = mf_jap.1.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = mf_jap.2
+	title = mf_jap.2.t
+	desc = mf_jap.2.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = mf_jap.2.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = mf_jap.3
+	title = mf_jap.3.t
+	desc = mf_jap.3.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = {
+		name = mf_jap.3.a
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = mf_jap.4
+	title = mf_jap.4.t
+	desc = mf_jap.4.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = mf_jap.4.a
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = mf_global.1
+	title = mf_global.1.t
+	desc = mf_global.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = mf_global.1.a
+		add_political_power = 100
+		add_stability = 0.05
+		add_war_support = 0.05
+		add_named_threat = { threat = 6 name = MF_THREAT_GLOBAL }
+	}
+}
+
+# ===== ЧИТАЛКА ПРАВИТЕЛЕЙ (ИНТЕРАКТИВНАЯ КНИГА) =====
+country_event = {
+	id = mf_codex.0
+	title = mf_codex.0.t
+	desc = mf_codex.0.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = mf_codex.0.a country_event = { id = mf_codex.1 } }
+	option = { name = mf_codex.0.b country_event = { id = mf_codex.2 } }
+	option = { name = mf_codex.0.c country_event = { id = mf_codex.3 } }
+	option = { name = mf_codex.0.e country_event = { id = mf_codex.10 } }
+}
+country_event = {
+	id = mf_codex.1
+	title = mf_codex.1.t
+	desc = mf_codex.1.d
+	picture = GFX_report_event_fascist_march
+	is_triggered_only = yes
+	option = { name = mf_codex.next country_event = { id = mf_codex.2 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.2
+	title = mf_codex.2.t
+	desc = mf_codex.2.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = { name = mf_codex.next country_event = { id = mf_codex.3 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.3
+	title = mf_codex.3.t
+	desc = mf_codex.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = mf_codex.next country_event = { id = mf_codex.4 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.4
+	title = mf_codex.4.t
+	desc = mf_codex.4.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = { name = mf_codex.next country_event = { id = mf_codex.5 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.5
+	title = mf_codex.5.t
+	desc = mf_codex.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = mf_codex.next country_event = { id = mf_codex.6 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.6
+	title = mf_codex.6.t
+	desc = mf_codex.6.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = { name = mf_codex.next country_event = { id = mf_codex.7 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.7
+	title = mf_codex.7.t
+	desc = mf_codex.7.d
+	picture = GFX_report_event_usa_heavy_cruiser
+	is_triggered_only = yes
+	option = { name = mf_codex.to_chronicle country_event = { id = mf_codex.10 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.10
+	title = mf_codex.10.t
+	desc = mf_codex.10.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = { name = mf_codex.next_ch country_event = { id = mf_codex.11 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.11
+	title = mf_codex.11.t
+	desc = mf_codex.11.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = mf_codex.next_ch country_event = { id = mf_codex.12 } }
+	option = { name = mf_codex.close }
+}
+country_event = {
+	id = mf_codex.12
+	title = mf_codex.12.t
+	desc = mf_codex.12.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = { name = mf_codex.back_hub country_event = { id = mf_codex.0 } }
+	option = { name = mf_codex.close }
+}
+

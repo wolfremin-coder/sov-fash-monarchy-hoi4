@@ -1266,3 +1266,33 @@ SOV_FASH_MONARCHY = {
 	color = rgb { 112 41 138 }
 	color_ui = rgb { 142 68 173 }
 }
+
+GER_MONFASH = {
+	color = rgb { 84 44 112 }
+	color_ui = rgb { 118 66 152 }
+}
+
+ENG_MONFASH = {
+	color = rgb { 108 52 131 }
+	color_ui = rgb { 146 78 174 }
+}
+
+FRA_MONFASH = {
+	color = rgb { 98 38 118 }
+	color_ui = rgb { 136 62 162 }
+}
+
+USA_MONFASH = {
+	color = rgb { 74 42 128 }
+	color_ui = rgb { 108 68 178 }
+}
+
+ITA_MONFASH = {
+	color = rgb { 122 30 112 }
+	color_ui = rgb { 162 54 150 }
+}
+
+JAP_MONFASH = {
+	color = rgb { 104 28 102 }
+	color_ui = rgb { 146 50 144 }
+}
