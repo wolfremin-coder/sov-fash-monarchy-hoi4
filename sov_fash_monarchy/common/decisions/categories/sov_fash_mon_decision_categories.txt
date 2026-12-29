@@ -1,0 +1,40 @@
+SOV_imperial_decrees_cat = {
+	icon = generic_monarchism
+	allowed = {
+		original_tag = SOV
+	}
+	visible = {
+		OR = {
+			has_cosmetic_tag = SOV_FASH_MONARCHY
+			has_completed_focus = SOV_secret_order_third_rome
+			NOT = { has_government = communism }
+		}
+	}
+	priority = 100
+}
+
+SOV_imperial_arsenal_cat = {
+	icon = generic_tank_research
+	allowed = { original_tag = SOV }
+	visible = {
+		OR = {
+			has_cosmetic_tag = SOV_FASH_MONARCHY
+			has_government = imperial_fascism
+			has_completed_focus = SOV_secret_order_third_rome
+		}
+	}
+	priority = 95
+}
+
+SOV_imperial_crusades_cat = {
+	icon = generic_military_academy
+	allowed = { original_tag = SOV }
+	visible = {
+		OR = {
+			has_cosmetic_tag = SOV_FASH_MONARCHY
+			has_government = imperial_fascism
+			has_completed_focus = SOV_secret_order_third_rome
+		}
+	}
+	priority = 90
+}

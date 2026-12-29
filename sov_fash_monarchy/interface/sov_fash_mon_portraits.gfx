@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_razar_anime"
+		texturefile = "gfx/leaders/SOV/razar_anime_portrait.dds"
+	}
+}

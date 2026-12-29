@@ -1,0 +1,81 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			SOV = {
+				mark_focus_tree_layout_dirty = yes
+				random_list = {
+					75 = { set_country_flag = SOV_peaceful_coup }
+					25 = { set_country_flag = SOV_will_have_cw }
+				}
+				country_event = { id = sov_fash_mon.0 days = 2 }
+			}
+			USA = {
+				random_list = {
+					50 = { set_country_flag = USA_will_sell_alaska }
+					50 = { set_country_flag = USA_refuse_alaska }
+				}
+			}
+		}
+	}
+	on_monthly_SOV = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						has_government = imperial_fascism
+						has_completed_focus = SOV_proclaim_fascist_empire
+						has_country_flag = SOV_imperial_color_locked
+					}
+					NOT = { has_cosmetic_tag = SOV_FASH_MONARCHY }
+				}
+				set_cosmetic_tag = SOV_FASH_MONARCHY
+			}
+		}
+	}
+	on_government_change = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = SOV
+					OR = {
+						has_government = imperial_fascism
+						has_completed_focus = SOV_proclaim_fascist_empire
+						has_country_flag = SOV_imperial_color_locked
+					}
+				}
+				set_cosmetic_tag = SOV_FASH_MONARCHY
+			}
+		}
+	}
+	on_civil_war_end = {
+		effect = {
+			if = { limit = { original_tag = SOV OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome } } SOV_disable_vanilla_mechanics = yes SOV_rename_cities_to_imperial = yes country_event = { id = sov_fash_mon.40 } }
+			if = {
+				limit = {
+					original_tag = SOV
+					OR = {
+						has_government = imperial_fascism
+						has_completed_focus = SOV_proclaim_fascist_empire
+						has_country_flag = SOV_imperial_color_locked
+					}
+				}
+				set_cosmetic_tag = SOV_FASH_MONARCHY
+			}
+		}
+	}
+	on_peace = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = SOV
+					OR = {
+						has_government = imperial_fascism
+						has_completed_focus = SOV_proclaim_fascist_empire
+						has_country_flag = SOV_imperial_color_locked
+					}
+				}
+				set_cosmetic_tag = SOV_FASH_MONARCHY
+			}
+		}
+	}
+}

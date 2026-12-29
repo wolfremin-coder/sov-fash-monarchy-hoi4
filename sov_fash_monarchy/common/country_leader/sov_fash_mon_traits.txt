@@ -1,0 +1,52 @@
+leader_traits = {
+	imperial_mladoross_ideologue = {
+		random = no
+		imperial_fascism_drift = 0.15
+		political_power_gain = 0.15
+		stability_factor = 0.05
+		ai_will_do = { factor = 2 }
+	}
+	imperial_chancellor = {
+		random = no
+		political_power_factor = 0.15
+		war_support_factor = 0.10
+		command_power_gain = 0.15
+		ai_will_do = { factor = 2 }
+	}
+	imperial_finance_minister = {
+		random = no
+		consumer_goods_factor = -0.10
+		production_speed_industrial_complex_factor = 0.12
+		trade_opinion_factor = 0.25
+		ai_will_do = { factor = 2 }
+	}
+	imperial_aviation_magnate = {
+		random = no
+		production_speed_air_base_factor = 0.20
+		experience_gain_air = 0.08
+		industrial_capacity_factory = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	imperial_okhrana_chief = {
+		random = no
+		stability_factor = 0.08
+		resistance_target = -0.25
+		foreign_subversive_activites = -0.35
+		compliance_growth = 0.10
+		ai_will_do = { factor = 2 }
+	}
+	imperial_industrial_magnate = {
+		random = no
+		production_speed_arms_factory_factor = 0.15
+		production_speed_infrastructure_factor = 0.15
+		local_resources_factor = 0.15
+		ai_will_do = { factor = 2 }
+	}
+	imperial_war_theorist = {
+		random = no
+		experience_gain_army = 0.10
+		land_doctrine_cost_factor = -0.15
+		planning_speed = 0.10
+		ai_will_do = { factor = 2 }
+	}
+}

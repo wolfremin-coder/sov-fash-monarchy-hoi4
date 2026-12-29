@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ideology_imperial_fascism_group"
+		texturefile = "gfx/interface/ideologies/imperial_fascism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_third_rome_absolutism"
+		texturefile = "gfx/interface/ideologies/imperial_fascism_group.tga"
+	}
+	spriteType = {
+		name = "GFX_ideology_mladoross_corporatism"
+		texturefile = "gfx/interface/ideologies/imperial_fascism_group.tga"
+	}
+}

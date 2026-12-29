@@ -1,0 +1,446 @@
+ideas = {
+	country = {
+		SOV_idea_imperial_fervor = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_fascism_drift_bonus
+			modifier = {
+				imperial_fascism_drift = 0.35
+				communism_drift = -0.50
+				democratic_drift = -0.50
+				stability_factor = -0.05
+			}
+		}
+		SOV_idea_third_rome_army = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				army_attack_factor = 0.10
+				army_org_factor = 0.10
+				conscription = 0.02
+			}
+		}
+		USA_idea_russian_gold_influx = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.15
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		SOV_idea_alaska_gold_payment = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				consumer_goods_factor = 0.15
+				industrial_capacity_factory = -0.10
+			}
+		}
+		SOV_idea_okhrana = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_secret_police
+			modifier = {
+				stability_factor = 0.05
+				resistance_target = -0.20
+				imperial_fascism_drift = 0.15
+				foreign_subversive_activites = -0.30
+			}
+		}
+		SOV_idea_symphony_of_church = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+		SOV_idea_eternal_empire = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_victors_of_ww1
+			modifier = {
+				political_power_factor = 0.15
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				compliance_growth = 0.15
+				research_speed_factor = 0.05
+			}
+		}
+		SOV_idea_corporate_economy = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+				consumer_goods_factor = -0.05
+			}
+		}
+		SOV_idea_gold_ruble = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.10
+				trade_opinion_factor = 0.25
+				stability_factor = 0.05
+			}
+		}
+		SOV_idea_resource_autarky = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				local_resources_factor = 0.20
+			}
+		}
+		SOV_idea_imperial_arsenals = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_factory_max_efficiency_factor = 0.08
+			}
+		}
+		SOV_idea_imperial_logistics = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_build_infrastructure
+			modifier = {
+				supply_consumption_factor = -0.10
+				army_speed_factor = 0.05
+			}
+		}
+		SOV_idea_economic_miracle = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.10
+				consumer_goods_factor = -0.10
+			}
+		}
+		SOV_idea_imperial_bonds = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_economic_increase
+			modifier = {
+				consumer_goods_factor = -0.10
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		SOV_idea_imperial_general_staff = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = general_staff
+			modifier = {
+				planning_speed = 0.15
+				max_planning = 0.10
+				army_leader_start_level = 1
+			}
+		}
+		SOV_idea_imperial_guard = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				army_morale_factor = 0.10
+				special_forces_cap = 0.08
+			}
+		}
+		SOV_idea_armor_supremacy = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_acquire_tanks
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_armor_speed_factor = 0.10
+			}
+		}
+		SOV_idea_unstoppable_host = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				breakthrough_factor = 0.12
+				army_org_regain = 0.10
+				out_of_supply_factor = -0.15
+			}
+		}
+	
+		SOV_idea_petrograd_capital = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.05
+				production_speed_dockyard_factor = 0.15
+			}
+		}
+		SOV_idea_restored_epaulettes = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				army_morale_factor = 0.10
+				army_org_factor = 0.05
+				command_power_gain = 0.20
+			}
+		}
+		SOV_idea_emigre_return = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				research_speed_factor = 0.05
+				planning_speed = 0.10
+			}
+		}
+		SOV_idea_pragmatic_schools = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.06
+				production_factory_efficiency_gain_factor = 0.08
+			}
+		}
+	
+		SOV_idea_absolute_monopoly = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_fascism_drift_bonus
+			modifier = {
+				imperial_fascism_drift = 0.50
+				communism_drift = -1.00
+				democratic_drift = -1.00
+				neutrality_drift = -0.50
+				fascism_drift = -0.25
+				stability_factor = 0.05
+			}
+		}
+		SOV_idea_imperial_total_mob = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.03
+				production_speed_arms_factory_factor = 0.15
+				mobilization_speed = 0.25
+			}
+		}
+	
+		SOV_idea_tsar_tank_program = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_acquire_tanks
+			modifier = {
+				army_armor_attack_factor = 0.15
+				army_armor_defence_factor = 0.10
+				army_armor_speed_factor = 0.10
+				breakthrough_factor = 0.10
+			}
+		}
+		SOV_idea_ilya_muromets = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				air_strategic_bomber_attack_factor = 0.15
+				air_superiority_efficiency = 0.10
+				air_mission_efficiency = 0.10
+			}
+		}
+		SOV_idea_grand_fleet_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				naval_damage_factor = 0.10
+				naval_speed_factor = 0.10
+				production_speed_dockyard_factor = 0.20
+			}
+		}
+		SOV_idea_obukhov_fire = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_artillery_regiments
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				army_artillery_defence_factor = 0.10
+			}
+		}
+		SOV_idea_cadet_corps = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_leader_start_level = 1
+				planning_speed = 0.15
+				army_org_factor = 0.05
+			}
+		}
+		SOV_idea_panslavic_banner = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				justify_war_goal_time = -0.35
+				army_attack_against_major_factor = 0.08
+				compliance_growth = 0.10
+			}
+		}
+		SOV_idea_census_mobilization = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_speed_buildings_factor = 0.08
+			}
+		}
+		SOV_idea_imperial_trade_boom = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.12
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		SOV_idea_first_plan_war = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				industrial_capacity_factory = 0.10
+			}
+		}
+	
+		SOV_idea_eve_of_total_war = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				war_support_factor = 0.15
+				industrial_capacity_factory = 0.12
+				conscription = 0.02
+			}
+		}
+		SOV_idea_total_war_fever = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_fascism_drift_bonus
+			modifier = {
+				army_attack_factor = 0.12
+				army_org_factor = 0.08
+				breakthrough_factor = 0.10
+				justify_war_goal_time = -0.50
+				war_support_factor = 0.20
+			}
+		}
+		SOV_idea_apocalyptic_crusade = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				conscription = 0.05
+				industrial_capacity_factory = 0.20
+				production_speed_arms_factory_factor = 0.25
+				army_attack_against_major_factor = 0.12
+				army_defence_against_major_factor = 0.12
+				surrender_limit = 0.20
+			}
+		}
+	
+		SOV_idea_crowned_autocrat = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_victors_of_ww1
+			modifier = {
+				political_power_gain = 0.30
+				stability_factor = 0.15
+				war_support_factor = 0.10
+				army_core_defence_factor = 0.10
+			}
+		}
+		SOV_idea_new_nobility = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_leader_start_level = 1
+				command_power_gain = 0.25
+				army_org_factor = 0.08
+			}
+		}
+		SOV_idea_new_guilds = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.12
+				consumer_goods_factor = -0.08
+			}
+		}
+		SOV_idea_imperial_express = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_build_infrastructure
+			modifier = {
+				supply_consumption_factor = -0.15
+				army_speed_factor = 0.08
+				production_speed_infrastructure_factor = 0.20
+			}
+		}
+	}
+}

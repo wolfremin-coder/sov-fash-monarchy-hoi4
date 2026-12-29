@@ -1,0 +1,320 @@
+SOV_imperial_decrees_cat = {
+	SOV_dec_adopt_purple_and_flag = {
+		icon = generic_form_nation
+		allowed = { original_tag = SOV }
+		visible = {
+			NOT = { has_cosmetic_tag = SOV_FASH_MONARCHY }
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			set_cosmetic_tag = SOV_FASH_MONARCHY
+			add_political_power = 25
+		}
+	}
+	SOV_dec_rally_monarchist_volunteers = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		visible = { has_completed_focus = SOV_secret_order_third_rome }
+		cost = 50
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_manpower = 75000
+			add_war_support = 0.03
+		}
+	}
+	SOV_dec_imperial_propaganda = {
+		icon = generic_political_discourse
+		allowed = { original_tag = SOV }
+		visible = { has_completed_focus = SOV_secret_order_third_rome }
+		cost = 50
+		days_re_enable = 150
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_stability = 0.08
+			add_popularity = { ideology = imperial_fascism popularity = 0.05 }
+		}
+	}
+	SOV_dec_forced_industrial_drive = {
+		icon = generic_industry
+		allowed = { original_tag = SOV }
+		visible = { has_completed_focus = SOV_secret_order_third_rome }
+		cost = 75
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_timed_idea = {
+				idea = SOV_idea_imperial_bonds
+				days = 90
+			}
+		}
+	}
+
+	SOV_dec_move_capital_petrograd = {
+		icon = generic_form_nation
+		allowed = { original_tag = SOV }
+		visible = {
+			owns_state = 195
+			NOT = { has_country_flag = SOV_petrograd_capital_moved }
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			country_event = { id = sov_fash_mon.8 }
+		}
+	}
+	SOV_dec_imperial_renaming_all = {
+		icon = generic_political_discourse
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = {
+				has_cosmetic_tag = SOV_FASH_MONARCHY
+				has_completed_focus = SOV_secret_order_third_rome
+			}
+		}
+		cost = 0
+		days_re_enable = 30
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			SOV_rename_cities_to_imperial = yes
+			country_event = { id = sov_fash_mon.21 }
+		}
+	}
+	SOV_dec_rename_tsargrad = {
+		icon = generic_form_nation
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { owns_state = 797 owns_state = 341 }
+			NOT = { has_country_flag = SOV_tsargrad_renamed }
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			country_event = { id = sov_fash_mon.20 }
+		}
+	}
+
+	SOV_dec_dissolve_comintern_and_purge = {
+		icon = generic_political_discourse
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = {
+				is_faction_leader = yes
+				NOT = { has_government = imperial_fascism }
+				NOT = { has_idea = SOV_idea_absolute_monopoly }
+			}
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			SOV_purge_old_regime_and_comintern = yes
+			add_ideas = SOV_idea_absolute_monopoly
+			set_politics = { ruling_party = imperial_fascism elections_allowed = no }
+			create_country_leader = {
+				name = "SOV_RAZAR_ROMANOVICH"
+				desc = "POLITICS_RAZAR_ROMANIKH_DESC"
+				picture = "GFX_portrait_razar_anime"
+				expire = "1965.1.1"
+				ideology = third_rome_absolutism
+				traits = { dictator }
+			}
+			set_cosmetic_tag = SOV_FASH_MONARCHY
+			country_event = { id = sov_fash_mon.22 }
+		}
+	}
+	SOV_dec_create_third_rome_pact = {
+		icon = generic_form_nation
+		allowed = { original_tag = SOV }
+		visible = {
+			is_in_faction = no
+			has_government = imperial_fascism
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			create_faction = THIRD_ROME_PACT
+			add_war_support = 0.05
+		}
+	}
+	SOV_dec_convene_sobor = {
+		icon = generic_national_unity
+		allowed = { original_tag = SOV }
+		visible = { has_government = imperial_fascism }
+		cost = 50
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_stability = 0.10
+			add_war_support = 0.05
+			add_command_power = 100
+			SOV_purge_old_regime_and_comintern = yes
+		}
+	}
+	SOV_dec_total_mobilization_rome = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		visible = {
+			has_government = imperial_fascism
+			NOT = { has_idea = SOV_idea_imperial_total_mob }
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_ideas = SOV_idea_imperial_total_mob
+		}
+	}
+	SOV_dec_integrate_mongolia_tuva = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = {
+			has_government = imperial_fascism
+			OR = { country_exists = MON country_exists = TAN }
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			if = {
+				limit = { country_exists = TAN }
+				annex_country = { target = TAN transfer_troops = yes }
+			}
+			if = {
+				limit = { country_exists = MON }
+				annex_country = { target = MON transfer_troops = yes }
+			}
+			add_political_power = 50
+		}
+	}
+
+	SOV_dec_build_putilov_megacomplex = {
+		icon = generic_industry
+		allowed = { original_tag = SOV }
+		visible = {
+			owns_state = 195
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			195 = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+		}
+	}
+	SOV_dec_build_ural_arsenals = {
+		icon = generic_construction
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT }
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+	}
+	SOV_dec_prospect_imperial_oil = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 60
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT }
+				add_resource = { type = oil amount = 24 }
+				add_resource = { type = steel amount = 16 }
+				add_resource = { type = aluminium amount = 10 }
+				add_resource = { type = chromium amount = 10 }
+			}
+		}
+	}
+	SOV_dec_form_imperial_guard_divisions = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 100
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_template = "Leyb-Gvardiya Imperii" } }
+				division_template = {
+					name = "Leyb-Gvardiya Imperii"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+						artillery_brigade = { x = 3 y = 0 }
+						artillery_brigade = { x = 3 y = 1 }
+						artillery_brigade = { x = 3 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						artillery = { x = 0 y = 1 }
+					}
+				}
+			}
+			if = {
+				limit = { owns_state = 195 }
+				195 = {
+					create_unit = { division = "name = \"1-y Preobrazhenskiy Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+					create_unit = { division = "name = \"2-y Semenovskiy Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+					create_unit = { division = "name = \"3-y Izmaylovskiy Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+					create_unit = { division = "name = \"4-y Leib-Gvardii Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+				}
+			}
+			else = {
+				capital_scope = {
+					create_unit = { division = "name = \"1-y Preobrazhenskiy Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+					create_unit = { division = "name = \"2-y Semenovskiy Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+					create_unit = { division = "name = \"3-y Izmaylovskiy Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+					create_unit = { division = "name = \"4-y Leib-Gvardii Polk\" division_template = \"Leyb-Gvardiya Imperii\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+				}
+			}
+		}
+	}
+	SOV_dec_imperial_research_grant = {
+		icon = generic_research
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 75
+		days_re_enable = 240
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_tech_bonus = { name = SOV_imp_res_grant bonus = 1.0 uses = 1 category = industry }
+			add_tech_bonus = { name = SOV_imp_res_elec bonus = 1.0 uses = 1 category = electronics }
+			add_doctrine_cost_reduction = { name = SOV_imp_res_doc cost_reduction = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+}

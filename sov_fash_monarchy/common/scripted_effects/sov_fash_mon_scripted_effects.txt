@@ -1,0 +1,141 @@
+SOV_disable_vanilla_mechanics = {
+	set_country_flag = SOV_paranoia_disabled
+	set_country_flag = SOV_no_paranoia
+	clr_country_flag = SOV_paranoia_system_active_flag
+	if = { limit = { has_variable = SOV_paranoia } clear_variable = SOV_paranoia }
+	if = { limit = { has_variable = SOV_paranoia_monthly_increase } clear_variable = SOV_paranoia_monthly_increase }
+	if = { limit = { has_variable = SOV_paranoia_weekly_increase } clear_variable = SOV_paranoia_weekly_increase }
+	SOV_remove_paranoia_effect = yes
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_second_five_year_plan_dynamic_modifier } } remove_dynamic_modifier = { modifier = SOV_second_five_year_plan_dynamic_modifier } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_third_five_year_plan_dynamic_modifier } } remove_dynamic_modifier = { modifier = SOV_third_five_year_plan_dynamic_modifier } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_third_five_year_plan_civilian_dynamic_modifier } } remove_dynamic_modifier = { modifier = SOV_third_five_year_plan_civilian_dynamic_modifier } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_third_five_year_plan_military_dynamic_modifier } } remove_dynamic_modifier = { modifier = SOV_third_five_year_plan_military_dynamic_modifier } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_fourth_five_year_plan_dynamic_modifier } } remove_dynamic_modifier = { modifier = SOV_fourth_five_year_plan_dynamic_modifier } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_third_five_year_plan_dynamic_modifier_alt } } remove_dynamic_modifier = { modifier = SOV_third_five_year_plan_dynamic_modifier_alt } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_third_five_year_plan_civilian_dynamic_modifier_alt } } remove_dynamic_modifier = { modifier = SOV_third_five_year_plan_civilian_dynamic_modifier_alt } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_third_five_year_plan_military_dynamic_modifier_alt } } remove_dynamic_modifier = { modifier = SOV_third_five_year_plan_military_dynamic_modifier_alt } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_fourth_five_year_plan_dynamic_modifier_alt } } remove_dynamic_modifier = { modifier = SOV_fourth_five_year_plan_dynamic_modifier_alt } }
+	if = { limit = { has_dynamic_modifier = { modifier = SOV_the_politburo_good_dynamic_modifier } } remove_dynamic_modifier = { modifier = SOV_the_politburo_good_dynamic_modifier } }
+	if = { limit = { has_idea = trotskyite_plot } remove_ideas = trotskyite_plot }
+	if = { limit = { has_idea = trotskyite_plot_purged } remove_ideas = trotskyite_plot_purged }
+	if = { limit = { has_idea = nkvd } remove_ideas = nkvd }
+	if = { limit = { has_idea = nkvd_2 } remove_ideas = nkvd_2 }
+	if = { limit = { has_idea = SOV_second_five_year_plan_fake } remove_ideas = SOV_second_five_year_plan_fake }
+	if = { limit = { has_idea = SOV_third_five_year_plan_fake } remove_ideas = SOV_third_five_year_plan_fake }
+	if = { limit = { has_idea = SOV_politburo } remove_ideas = SOV_politburo }
+	if = { limit = { has_idea = SOV_the_politburo } remove_ideas = SOV_the_politburo }
+	if = { limit = { has_idea = SOV_paranoia_idea } remove_ideas = SOV_paranoia_idea }
+	if = { limit = { has_idea = SOV_great_purge_idea } remove_ideas = SOV_great_purge_idea }
+}
+
+SOV_rename_cities_to_imperial = {
+	set_province_name = { id = 108 name = IMP_VP_108 }
+	set_province_name = { id = 310 name = IMP_VP_310 }
+	set_province_name = { id = 392 name = IMP_VP_392 }
+	set_province_name = { id = 1384 name = IMP_VP_1384 }
+	set_province_name = { id = 1591 name = IMP_VP_1591 }
+	set_province_name = { id = 1599 name = IMP_VP_1599 }
+	set_province_name = { id = 1821 name = IMP_VP_1821 }
+	set_province_name = { id = 3083 name = IMP_VP_3083 }
+	set_province_name = { id = 3134 name = IMP_VP_3134 }
+	set_province_name = { id = 3151 name = IMP_VP_3151 }
+	set_province_name = { id = 3152 name = IMP_VP_3152 }
+	set_province_name = { id = 3320 name = IMP_VP_3320 }
+	set_province_name = { id = 3529 name = IMP_VP_3529 }
+	set_province_name = { id = 3653 name = IMP_VP_3653 }
+	set_province_name = { id = 3672 name = IMP_VP_3672 }
+	set_province_name = { id = 3734 name = IMP_VP_3734 }
+	set_province_name = { id = 6124 name = IMP_VP_6124 }
+	set_province_name = { id = 6245 name = IMP_VP_6245 }
+	set_province_name = { id = 6296 name = IMP_VP_6296 }
+	set_province_name = { id = 6332 name = IMP_VP_6332 }
+	set_province_name = { id = 6474 name = IMP_VP_6474 }
+	set_province_name = { id = 6701 name = IMP_VP_6701 }
+	set_province_name = { id = 7274 name = IMP_VP_7274 }
+	set_province_name = { id = 7597 name = IMP_VP_7597 }
+	set_province_name = { id = 9221 name = IMP_VP_9221 }
+	set_province_name = { id = 9262 name = IMP_VP_9262 }
+	set_province_name = { id = 9402 name = IMP_VP_9402 }
+	set_province_name = { id = 9461 name = IMP_VP_9461 }
+	set_province_name = { id = 9628 name = IMP_VP_9628 }
+	set_province_name = { id = 9833 name = IMP_VP_9833 }
+	set_province_name = { id = 10256 name = IMP_VP_10256 }
+	set_province_name = { id = 11105 name = IMP_VP_11105 }
+	set_province_name = { id = 11225 name = IMP_VP_11225 }
+	set_province_name = { id = 11375 name = IMP_VP_11375 }
+	set_province_name = { id = 11405 name = IMP_VP_11405 }
+	set_province_name = { id = 11437 name = IMP_VP_11437 }
+	set_province_name = { id = 11523 name = IMP_VP_11523 }
+	set_province_name = { id = 11617 name = IMP_VP_11617 }
+	set_province_name = { id = 11842 name = IMP_VP_11842 }
+	set_province_name = { id = 12333 name = IMP_VP_12333 }
+	set_province_name = { id = 12583 name = IMP_VP_12583 }
+	137 = { set_state_name = IMP_STATE_137 }
+	192 = { set_state_name = IMP_STATE_192 }
+	195 = { set_state_name = IMP_STATE_195 }
+	200 = { set_state_name = IMP_STATE_200 }
+	202 = { set_state_name = IMP_STATE_202 }
+	206 = { set_state_name = IMP_STATE_206 }
+	213 = { set_state_name = IMP_STATE_213 }
+	217 = { set_state_name = IMP_STATE_217 }
+	218 = { set_state_name = IMP_STATE_218 }
+	219 = { set_state_name = IMP_STATE_219 }
+	221 = { set_state_name = IMP_STATE_221 }
+	226 = { set_state_name = IMP_STATE_226 }
+	227 = { set_state_name = IMP_STATE_227 }
+	228 = { set_state_name = IMP_STATE_228 }
+	234 = { set_state_name = IMP_STATE_234 }
+	247 = { set_state_name = IMP_STATE_247 }
+	250 = { set_state_name = IMP_STATE_250 }
+	251 = { set_state_name = IMP_STATE_251 }
+	252 = { set_state_name = IMP_STATE_252 }
+	400 = { set_state_name = IMP_STATE_400 }
+	405 = { set_state_name = IMP_STATE_405 }
+	570 = { set_state_name = IMP_STATE_570 }
+	584 = { set_state_name = IMP_STATE_584 }
+	586 = { set_state_name = IMP_STATE_586 }
+	653 = { set_state_name = IMP_STATE_653 }
+	797 = { set_state_name = IMP_STATE_797 }
+}
+
+SOV_rename_petrograd_to_spb = {
+	set_province_name = { id = 3151 name = IMP_VP_SPB_ALT }
+	195 = { set_state_name = IMP_STATE_SPB_ALT }
+}
+
+SOV_rename_tsargrad_effect = {
+	set_province_name = { id = 9833 name = IMP_VP_TSARGRAD }
+	797 = { set_state_name = IMP_STATE_TSARGRAD }
+}
+
+SOV_purge_old_regime_and_comintern = {
+	SOV_disable_vanilla_mechanics = yes
+	if = {
+		limit = { is_faction_leader = yes }
+		dismantle_faction = yes
+	}
+	else_if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	set_popularities = {
+		democratic = 0
+		communism = 0
+		fascism = 0
+		neutrality = 0
+		imperial_fascism = 100
+	}
+}
+
+SOV_send_union_ultimatums = {
+	if = { limit = { country_exists = UKR NOT = { is_subject_of = ROOT } NOT = { has_war_with = UKR } } UKR = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+	if = { limit = { country_exists = BLR NOT = { is_subject_of = ROOT } NOT = { has_war_with = BLR } } BLR = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+	if = { limit = { country_exists = GEO NOT = { is_subject_of = ROOT } NOT = { has_war_with = GEO } } GEO = { country_event = { id = sov_fash_mon.33 days = 3 } } }
+	if = { limit = { country_exists = ARM NOT = { is_subject_of = ROOT } NOT = { has_war_with = ARM } } ARM = { country_event = { id = sov_fash_mon.33 days = 3 } } }
+	if = { limit = { country_exists = AZR NOT = { is_subject_of = ROOT } NOT = { has_war_with = AZR } } AZR = { country_event = { id = sov_fash_mon.33 days = 3 } } }
+	if = { limit = { country_exists = KAZ NOT = { is_subject_of = ROOT } NOT = { has_war_with = KAZ } } KAZ = { country_event = { id = sov_fash_mon.33 days = 4 } } }
+	if = { limit = { country_exists = UZB NOT = { is_subject_of = ROOT } NOT = { has_war_with = UZB } } UZB = { country_event = { id = sov_fash_mon.33 days = 4 } } }
+	if = { limit = { country_exists = TMS NOT = { is_subject_of = ROOT } NOT = { has_war_with = TMS } } TMS = { country_event = { id = sov_fash_mon.33 days = 5 } } }
+	if = { limit = { country_exists = TAJ NOT = { is_subject_of = ROOT } NOT = { has_war_with = TAJ } } TAJ = { country_event = { id = sov_fash_mon.33 days = 5 } } }
+	if = { limit = { country_exists = KYR NOT = { is_subject_of = ROOT } NOT = { has_war_with = KYR } } KYR = { country_event = { id = sov_fash_mon.33 days = 5 } } }
+}

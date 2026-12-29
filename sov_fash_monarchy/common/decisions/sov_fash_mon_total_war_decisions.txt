@@ -1,0 +1,87 @@
+SOV_imperial_crusades_cat = {
+	SOV_dec_ultimatum_all_republics = {
+		icon = generic_form_nation
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = {
+				country_exists = UKR country_exists = BLR country_exists = GEO country_exists = ARM country_exists = AZR
+				country_exists = KAZ country_exists = UZB country_exists = TMS country_exists = TAJ country_exists = KYR
+			}
+		}
+		cost = 30
+		days_re_enable = 60
+		ai_will_do = { factor = 3 }
+		complete_effect = {
+			SOV_send_union_ultimatums = yes
+			add_named_threat = { threat = 4 name = SOV_threat_union_ultimatums }
+		}
+	}
+	SOV_dec_ultimatum_ukr_blr = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = { OR = { country_exists = UKR country_exists = BLR } }
+		cost = 20
+		days_re_enable = 45
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } } UKR = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = BLR NOT = { has_war_with = BLR } } BLR = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+		}
+	}
+	SOV_dec_ultimatum_caucasus = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = { OR = { country_exists = GEO country_exists = ARM country_exists = AZR } }
+		cost = 20
+		days_re_enable = 45
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			if = { limit = { country_exists = GEO NOT = { has_war_with = GEO } } GEO = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = ARM NOT = { has_war_with = ARM } } ARM = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = AZR NOT = { has_war_with = AZR } } AZR = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+		}
+	}
+	SOV_dec_ultimatum_central_asia = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { country_exists = KAZ country_exists = UZB country_exists = TMS country_exists = TAJ country_exists = KYR }
+		}
+		cost = 20
+		days_re_enable = 45
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			if = { limit = { country_exists = KAZ NOT = { has_war_with = KAZ } } KAZ = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } UZB = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } } TMS = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = TAJ NOT = { has_war_with = TAJ } } TAJ = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+			if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } KYR = { country_event = { id = sov_fash_mon.33 days = 2 } } }
+		}
+	}
+	SOV_dec_accelerate_total_war = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		visible = {
+			NOT = { has_country_flag = SOV_total_war_road_started }
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			country_event = { id = sov_fash_mon.36 }
+		}
+	}
+	SOV_dec_declare_total_war_now = {
+		icon = generic_national_unity
+		allowed = { original_tag = SOV }
+		visible = {
+			NOT = { has_country_flag = SOV_total_war_proclaimed }
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			country_event = { id = sov_fash_mon.39 }
+		}
+	}
+}

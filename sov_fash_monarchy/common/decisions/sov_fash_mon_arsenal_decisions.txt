@@ -1,0 +1,330 @@
+SOV_imperial_decrees_cat = {
+	SOV_dec_lock_imperial_purple = {
+		icon = generic_form_nation
+		allowed = { original_tag = SOV }
+		visible = {
+			NOT = { has_country_flag = SOV_imperial_color_locked }
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			set_country_flag = SOV_imperial_color_locked
+			set_cosmetic_tag = SOV_FASH_MONARCHY
+			add_political_power = 15
+		}
+	}
+	SOV_dec_imperial_census = {
+		icon = generic_political_discourse
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 50
+		days_re_enable = 180
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_manpower = 150000
+			add_stability = 0.05
+			add_timed_idea = { idea = SOV_idea_census_mobilization days = 120 }
+		}
+	}
+	SOV_dec_gold_reserve_buyout = {
+		icon = generic_industry
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+		}
+		cost = 40
+		days_re_enable = 120
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_timed_idea = { idea = SOV_idea_imperial_trade_boom days = 90 }
+		}
+	}
+	SOV_dec_imperial_academy_reform = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { has_government = imperial_fascism has_completed_focus = SOV_secret_order_third_rome }
+			NOT = { has_idea = SOV_idea_cadet_corps }
+		}
+		cost = 60
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			army_experience = 50
+			add_ideas = SOV_idea_cadet_corps
+		}
+	}
+}
+
+SOV_imperial_arsenal_cat = {
+	SOV_dec_tech_breakthrough_tanks = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_idea = SOV_idea_tsar_tank_program } }
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 3 }
+		complete_effect = {
+			add_ideas = SOV_idea_tsar_tank_program
+			add_tech_bonus = { name = SOV_tsar_tank_b bonus = 1.0 uses = 2 category = armor }
+			country_event = { id = sov_fash_mon.25 }
+		}
+	}
+	SOV_dec_spawn_medium_tank_corps = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		cost = 100
+		days_re_enable = 240
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_template = "Bronyekorpus Imperii" } }
+				division_template = {
+					name = "Bronyekorpus Imperii"
+					regiments = {
+						medium_armor = { x = 0 y = 0 }
+						medium_armor = { x = 0 y = 1 }
+						medium_armor = { x = 0 y = 2 }
+						medium_armor = { x = 0 y = 3 }
+						motorized = { x = 1 y = 0 }
+						motorized = { x = 1 y = 1 }
+						motorized = { x = 1 y = 2 }
+						motorized = { x = 1 y = 3 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = { division = "name = \"1-y Zheleznyy Korpus\" division_template = \"Bronyekorpus Imperii\" start_experience_factor = 0.75 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"2-y Zheleznyy Korpus\" division_template = \"Bronyekorpus Imperii\" start_experience_factor = 0.75 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"3-y Zheleznyy Korpus\" division_template = \"Bronyekorpus Imperii\" start_experience_factor = 0.75 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"4-y Zheleznyy Korpus\" division_template = \"Bronyekorpus Imperii\" start_experience_factor = 0.75 start_equipment_factor = 1.0" owner = ROOT }
+			}
+		}
+	}
+	SOV_dec_spawn_heavy_tank_brigade = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		cost = 120
+		days_re_enable = 300
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_template = "Tyazhelaya Brigada Bogatyr" } }
+				division_template = {
+					name = "Tyazhelaya Brigada Bogatyr"
+					regiments = {
+						heavy_armor = { x = 0 y = 0 }
+						heavy_armor = { x = 0 y = 1 }
+						heavy_armor = { x = 0 y = 2 }
+						heavy_armor = { x = 0 y = 3 }
+						motorized = { x = 1 y = 0 }
+						motorized = { x = 1 y = 1 }
+						motorized = { x = 1 y = 2 }
+						motorized = { x = 1 y = 3 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						artillery = { x = 0 y = 1 }
+						logistics_company = { x = 0 y = 2 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = { division = "name = \"1-ya Brigada Bogatyr\" division_template = \"Tyazhelaya Brigada Bogatyr\" start_experience_factor = 0.8 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"2-ya Brigada Bogatyr\" division_template = \"Tyazhelaya Brigada Bogatyr\" start_experience_factor = 0.8 start_equipment_factor = 1.0" owner = ROOT }
+			}
+		}
+	}
+	SOV_dec_spawn_fast_mechanized = {
+		icon = generic_army_support
+		allowed = { original_tag = SOV }
+		cost = 80
+		days_re_enable = 200
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_template = "Konnogvardeyskaya Bystraya" } }
+				division_template = {
+					name = "Konnogvardeyskaya Bystraya"
+					regiments = {
+						light_armor = { x = 0 y = 0 }
+						light_armor = { x = 0 y = 1 }
+						light_armor = { x = 0 y = 2 }
+						light_armor = { x = 0 y = 3 }
+						motorized = { x = 1 y = 0 }
+						motorized = { x = 1 y = 1 }
+						motorized = { x = 1 y = 2 }
+						motorized = { x = 1 y = 3 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = { division = "name = \"1-ya Konnogvardeyskaya\" division_template = \"Konnogvardeyskaya Bystraya\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"2-ya Konnogvardeyskaya\" division_template = \"Konnogvardeyskaya Bystraya\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"3-ya Konnogvardeyskaya\" division_template = \"Konnogvardeyskaya Bystraya\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+				create_unit = { division = "name = \"4-ya Konnogvardeyskaya\" division_template = \"Konnogvardeyskaya Bystraya\" start_experience_factor = 0.7 start_equipment_factor = 1.0" owner = ROOT }
+			}
+		}
+	}
+	SOV_dec_issue_stockpile_guns = {
+		icon = generic_industry
+		allowed = { original_tag = SOV }
+		cost = 60
+		days_re_enable = 150
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 12000 producer = ROOT }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 1200 producer = ROOT }
+			add_equipment_to_stockpile = { type = support_equipment amount = 600 producer = ROOT }
+			add_equipment_to_stockpile = { type = motorized_equipment amount = 1000 producer = ROOT }
+			add_equipment_to_stockpile = { type = train_equipment amount = 35 producer = ROOT }
+			add_equipment_to_stockpile = { type = convoy amount = 60 producer = ROOT }
+		}
+	}
+	SOV_dec_sikorsky_bomber_program = {
+		icon = generic_research
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_idea = SOV_idea_ilya_muromets } }
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			air_experience = 80
+			add_ideas = SOV_idea_ilya_muromets
+			add_tech_bonus = { name = SOV_muromets_air_b bonus = 1.0 uses = 2 category = air_equipment }
+			if = { limit = { owns_state = 195 } 195 = { add_building_construction = { type = air_base level = 3 instant_build = yes } } }
+			if = { limit = { owns_state = 219 } 219 = { add_building_construction = { type = air_base level = 3 instant_build = yes } } }
+			country_event = { id = sov_fash_mon.26 }
+		}
+	}
+	SOV_dec_grand_fleet_program = {
+		icon = generic_construction
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_idea = SOV_idea_grand_fleet_spirit } }
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			navy_experience = 80
+			add_ideas = SOV_idea_grand_fleet_spirit
+			add_tech_bonus = { name = SOV_grand_fleet_b bonus = 1.0 uses = 2 category = naval_equipment }
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT is_coastal = yes }
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = { type = dockyard level = 4 instant_build = yes }
+			}
+			country_event = { id = sov_fash_mon.27 }
+		}
+	}
+	SOV_dec_obukhov_artillery_barrage = {
+		icon = generic_industry
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_idea = SOV_idea_obukhov_fire } }
+		cost = 60
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_ideas = SOV_idea_obukhov_fire
+			add_tech_bonus = { name = SOV_obukhov_art_b bonus = 1.0 uses = 2 category = artillery }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 1500 producer = ROOT }
+		}
+	}
+	SOV_dec_rocket_secret_project = {
+		icon = generic_research
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_country_flag = SOV_chariot_started } }
+		cost = 100
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			set_country_flag = SOV_chariot_started
+			add_tech_bonus = { name = SOV_chariot_rockets bonus = 1.0 uses = 2 category = rocketry }
+			add_tech_bonus = { name = SOV_chariot_nuclear bonus = 1.0 uses = 1 category = nuclear }
+			add_tech_bonus = { name = SOV_chariot_elec bonus = 1.0 uses = 1 category = electronics }
+			country_event = { id = sov_fash_mon.28 }
+		}
+	}
+}
+
+SOV_imperial_crusades_cat = {
+	SOV_dec_ultimatum_baltic = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = {
+			OR = { country_exists = EST country_exists = LAT country_exists = LIT }
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			every_state = {
+				limit = { OR = { is_core_of = EST is_core_of = LAT is_core_of = LIT } }
+				add_claim_by = ROOT
+			}
+			if = { limit = { country_exists = EST NOT = { has_war_with = EST } } create_wargoal = { type = annex_everything target = EST } }
+			if = { limit = { country_exists = LAT NOT = { has_war_with = LAT } } create_wargoal = { type = annex_everything target = LAT } }
+			if = { limit = { country_exists = LIT NOT = { has_war_with = LIT } } create_wargoal = { type = annex_everything target = LIT } }
+		}
+	}
+	SOV_dec_manchuria_railway = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_country_flag = SOV_kvzhd_claimed } }
+		cost = 60
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			set_country_flag = SOV_kvzhd_claimed
+			add_war_support = 0.10
+			328 = { add_claim_by = ROOT }
+			714 = { add_claim_by = ROOT }
+			715 = { add_claim_by = ROOT }
+			716 = { add_claim_by = ROOT }
+			761 = { add_claim_by = ROOT }
+			if = { limit = { country_exists = MAN NOT = { has_war_with = MAN } } create_wargoal = { type = annex_everything target = MAN } }
+			country_event = { id = sov_fash_mon.29 }
+		}
+	}
+	SOV_dec_persia_corridor = {
+		icon = generic_operation
+		allowed = { original_tag = SOV }
+		visible = {
+			country_exists = PER
+			NOT = { has_country_flag = SOV_persia_claimed }
+		}
+		cost = 60
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			set_country_flag = SOV_persia_claimed
+			add_war_support = 0.08
+			create_wargoal = { type = annex_everything target = PER }
+			country_event = { id = sov_fash_mon.30 }
+		}
+	}
+	SOV_dec_slavic_brotherhood = {
+		icon = generic_national_unity
+		allowed = { original_tag = SOV }
+		visible = { NOT = { has_idea = SOV_idea_panslavic_banner } }
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_political_power = 100
+			add_war_support = 0.10
+			add_ideas = SOV_idea_panslavic_banner
+		}
+	}
+}

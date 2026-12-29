@@ -1,0 +1,271 @@
+characters = {
+	SOV_imp_adv_kazembek = {
+		name = SOV_imp_adv_kazembek
+		portraits = {
+			civilian = { small = "GFX_idea_generic_political_advisor_europe_1" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SOV_imp_adv_kazembek
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_mladoross_ideologue }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	SOV_imp_adv_rodzaevsky = {
+		name = SOV_imp_adv_rodzaevsky
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_konstantin_rodzaevsky"
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SOV_imp_adv_rodzaevsky
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_chancellor }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	SOV_imp_adv_kokovtsov = {
+		name = SOV_imp_adv_kokovtsov
+		portraits = {
+			civilian = { small = "GFX_idea_generic_political_advisor_europe_3" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SOV_imp_adv_kokovtsov
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_finance_minister }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	SOV_imp_adv_sikorsky = {
+		name = SOV_imp_adv_sikorsky
+		portraits = {
+			civilian = { small = "GFX_idea_generic_political_advisor_europe_4" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SOV_imp_adv_sikorsky
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_aviation_magnate }
+			ai_will_do = { factor = 1 }
+		}
+	}
+	SOV_imp_adv_okhrana_chief = {
+		name = SOV_imp_adv_okhrana_chief
+		portraits = {
+			civilian = { small = "GFX_idea_generic_political_advisor_europe_5" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SOV_imp_adv_okhrana_chief
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_okhrana_chief }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	SOV_imp_adv_putilov = {
+		name = SOV_imp_adv_putilov
+		portraits = {
+			civilian = { small = "GFX_idea_generic_political_advisor_europe_6" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SOV_imp_adv_putilov
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_industrial_magnate }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	SOV_imp_theorist_svechin = {
+		name = SOV_imp_theorist_svechin
+		portraits = {
+			army = { small = "GFX_idea_generic_army_europe_2" }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = SOV_imp_theorist_svechin
+			ledger = army
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			cost = 100
+			traits = { imperial_war_theorist }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	SOV_imp_gen_wrangel = {
+		name = SOV_imp_gen_wrangel
+		portraits = {
+			army = {
+				large = "GFX_portrait_europe_generic_land_1"
+				small = "GFX_idea_generic_army_europe_1"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SOV_imp_gen_wrangel
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			traits = { army_chief_offensive_3 }
+			cost = 100
+			ai_will_do = { factor = 2 }
+		}
+		field_marshal = {
+			traits = { offensive_doctrine fast_planner war_hero }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+			visible = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+		}
+	}
+	SOV_imp_gen_denikin = {
+		name = SOV_imp_gen_denikin
+		portraits = {
+			army = {
+				large = "GFX_portrait_europe_generic_land_2"
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SOV_imp_gen_denikin
+			ledger = army
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			traits = { army_infantry_3 }
+			cost = 100
+			ai_will_do = { factor = 2 }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter organizer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+			visible = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+		}
+	}
+	SOV_imp_adm_kolchak = {
+		name = SOV_imp_adm_kolchak
+		portraits = {
+			navy = {
+				large = "GFX_portrait_europe_generic_navy_1"
+				small = "GFX_idea_generic_navy_europe_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SOV_imp_adm_kolchak
+			allowed = { original_tag = SOV }
+			available = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+			traits = { navy_chief_decisive_battle_3 }
+			cost = 100
+			ai_will_do = { factor = 2 }
+		}
+		navy_leader = {
+			traits = { superior_tactician ironside }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 5
+			coordination_skill = 5
+			visible = {
+				OR = {
+					has_government = imperial_fascism
+					has_cosmetic_tag = SOV_FASH_MONARCHY
+					has_completed_focus = SOV_secret_order_third_rome
+				}
+			}
+		}
+	}
+}
